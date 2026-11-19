@@ -1,0 +1,8 @@
+{
+  "columns": {
+    "characters": ["title","birthday","affiliation","vision","constellation","description","voice","stories"]
+  },
+  "characters": {
+    "Manekin": ["",null,"——","Ninguna","——","Una marioneta que les dio a Paimon y a ti una bruja conocida con el seudónimo de “Octavia”. Es perfecta para explorar los secretos del Edén Miliastra.",["——","——","——","——"],[]]
+  }
+}

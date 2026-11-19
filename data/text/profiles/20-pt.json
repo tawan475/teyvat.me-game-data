@@ -1,0 +1,8 @@
+{
+  "columns": {
+    "characters": ["title","birthday","affiliation","vision","constellation","description","voice","stories"]
+  },
+  "characters": {
+    "Manekin": ["",null,"——","Nenhuma","——","Um Manequim presenteado a você e Paimon por uma bruxa sob o pseudônimo \"Octavia\". É especialista em explorar os mistérios selados dentro do Miliastra Arcanum.",["——","——","——","——"],[]]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "columns": {
+    "arLevels": ["unlock"]
+  },
+  "sections": {
+    "arLevels": {
+      "14": "Sistem Commission dan Dispatch terbuka",
+      "16": "Sistem Co-op terbuka",
+      "20": "Level Dunia meningkat menjadi Lv. 1;Level monster dan Boss meningkat;Hadiah yang diperoleh meningkat.\\nBatas Rank Adventure meningkat menjadi 25.",
+      "26": "Batas Ekspedisi meningkat",
+      "30": "Level Dunia meningkat menjadi Lv. 3. Level monster dan Boss meningkat. Hadiah yang diperoleh meningkat.\\nBatas Adventure Rank meningkat menjadi 35.",
+      "31": "Batas Ekspedisi meningkat",
+      "36": "Batas Ekspedisi meningkat",
+      "40": "Level Dunia meningkat; Level monster dan Boss meningkat; Hadiah dari musuh meningkat\\nBatas Rank Adventure meningkat menjadi Lv. 45.",
+      "55": "Level Dunia meningkat;Level monster dan Boss meningkat;Hadiah dari musuh meningkat\\nBatas Rank Adventure meningkat menjadi Lv. 60."
+    }
+  }
+}

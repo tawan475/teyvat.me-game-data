@@ -1,0 +1,68 @@
+{
+  "columns": {
+    "tribalChapters": ["number","name"],
+    "tribes": ["name","title"],
+    "flowerLandTasks": ["name","description"],
+    "flowerLandGroups": ["name"]
+  },
+  "sections": {
+    "tribalChapters": {
+      "1": ["Yupanquis Wendefeuer – 1. Akt","Ein geheimnisvoller Besucher aus Huitztlan"],
+      "2": ["Yupanquis Wendefeuer – 2. Akt","Zeremonie eines Helden"],
+      "3": ["Yupanquis Wendefeuer – 3. Akt","Abmachung mit Kinich"],
+      "4": ["Wohin das Quellwasser fließt – 1. Akt","Die nach der geheimnisvollen Insel Suchenden"],
+      "5": ["Wohin das Quellwasser fließt – 2. Akt","Die Legende der geheimnisvollen Insel"],
+      "6": ["Wohin das Quellwasser fließt – 3. Akt","Die Reise zur geheimnisvollen Insel"],
+      "7": ["Gebete und Wünsche an die Gipfel der Berge – 1. Akt","Wirre Tepetli-Geräusche"],
+      "8": ["Gebete und Wünsche an die Gipfel der Berge – 2. Akt","Undeutliche Echos"],
+      "9": ["Gebete und Wünsche an die Gipfel der Berge – 3. Akt","Melodiöser Gesang"],
+      "10": ["Erinnerungen voll fließender Farben – 1. Akt","Mission der Meister des Nachtwinds"],
+      "11": ["Erinnerungen voll fließender Farben – 2. Akt","Die legendäre „Farbe“"],
+      "12": ["Erinnerungen voll fließender Farben – 3. Akt","Wahrheit über die Schlacht der sieben Farben"],
+      "13": ["Von welkenden Blumen und fallenden Federn – 1. Akt","Der Flügellose von Tlalocan"],
+      "14": ["Von welkenden Blumen und fallenden Federn – 2. Akt","Die Nacht vor der Prüfung"],
+      "15": ["Von welkenden Blumen und fallenden Federn – 3. Akt","Speere und Flügel"],
+      "16": ["Pilztastischer Wunderplatz – 1. Akt","Glühende Hitze im Kollektiv der Fülle"],
+      "17": ["Pilztastischer Wunderplatz – 2. Akt","Eine kleine Pause auf der Obstplantage"],
+      "18": ["Pilztastischer Wunderplatz – 3. Akt","Ein Feld voller Pilze"]
+    },
+    "tribes": {
+      "1": ["Nachkommen der Baumkrone","Huitztlan – „Nachkommen der Baumkrone“"],
+      "2": ["Menschen der Quellen","Meztli – „Menschen der Quellen“"],
+      "3": ["Kinder der Echos","Nanatzcayan – „Kinder der Echos“"],
+      "4": ["Meister des Nachtwinds","Mictlan – Meister des Nachtwinds"],
+      "5": ["Blumenfeder-Klan","Tlalocan – Blumenfeder-Klan"],
+      "6": ["Kollektiv der Fülle","Teteocan – „Kollektiv der Fülle“"]
+    },
+    "flowerLandTasks": {
+      "101": ["","Sie nahm das Mondlicht und verlieh dir im Gegenzug den „Segen der Mondgöttin“."],
+      "102": ["Ihre Vergangenheit","Obwohl sie sagte, sie sei von zu Hause weggelaufen, scheint sie trotzdem noch einige schöne Erinnerungen an Zuhause zu haben."],
+      "103": ["Die Künstlerin an der Seite des Mondes I","Eine kleine Malerin versucht ihr Bestes, um euch ihre Göttin vorzustellen."],
+      "104": ["Mondlicht-Sonate","Die geniale Mechanikerin hat ihr Instrument mit großem Einfallsreichtum repariert. Du kannst nicht anders, als dich zu fragen, was für Musik es wohl hervorbringen wird."],
+      "105": ["Das schwache Leuchten der Heimkehr","„Ich sehe gern dabei zu, wie Menschen ihren Weg zurück nach Hause finden, zu dem Ort, an den sie gehören.“"],
+      "106": ["Möge das Mondlicht uns verbinden","Ob Tag oder Nacht, möge das Mondlicht uns verbinden."],
+      "107": ["Die Künstlerin an der Seite des Mondes II","In den Augen der kleinen Künstlerin sieht die Mondgöttin fröhlich aus."],
+      "108": ["Der die Nacht schmückende Mond","Der Mond geht auf und unter. Das Spielbrett spiegelt die Gezeiten der Geschichte wider."],
+      "109": ["Wandelhaftes Mondlicht","Der Mond verändert sich ständig. Komm und spiel in Zukunft weitere Spiele mit den Kuuhenki!"],
+      "110": ["Mondlicht-Sonate – Verweilender Wiederklang","Die Erinnerungen an vergangene Reisen werden für immer in ihrem Herzen nachklingen."],
+      "111": ["Die Künstlerin an der Seite des Mondes III","Würde die Kunstausstellung auf dem Mond stattfinden ...?"],
+      "112": ["Hoch die Tassen unter dem Mond","„Etwas, das nicht zu schwer ist“ ... Was für ein Getränk will sie denn?"],
+      "113": ["Wandelhaftes Mondlicht",""],
+      "114": ["Mondlicht-Sonate – Verweilender Wiederklang",""],
+      "115": ["Hoch die Tassen unter dem Mond",""],
+      "116": ["Der die Nacht schmückende Mond",""],
+      "117": ["Spiel mit dem Mond","Als das Mondlicht sie sanft umfließt, bringt sie Luonnotar erneut in diese Welt zurück."],
+      "118": ["Der heimkehrende Mond","Jetzt ... „Ich bin zuhause“."],
+      "119": ["Die Künstlerin an der Seite des Mondes IV","Durch die sanften Pinselstriche der kleinen Malerin erwächst eine Columbina, die von einem eher ungewohnten Glücksgefühl erfüllt ist."],
+      "120": ["Der Mond schmückt die Nacht: Die drei Monde","Der Mond geht auf und unter und das Spielbrett wird zur Erweiterung der Zukunft selbst."],
+      "121": ["Wo versteckt sich der Mond?","Sie und ihre Kuuhenki haben es stets verstanden, sich gegenseitig aufzumuntern."],
+      "122": ["Ein Geschenk von ihr","Sobald der Mond wieder am Himmel erscheint, wird ihr sanftes Licht erneut das strahlende Lächeln ihrer Freunde zum Vorschein bringen."],
+      "123": ["Ewig während wie der Mond",""]
+    },
+    "flowerLandGroups": {
+      "1": "Mondchroniken I",
+      "2": "Mondchroniken II",
+      "3": "Mondchroniken III"
+    }
+  }
+}

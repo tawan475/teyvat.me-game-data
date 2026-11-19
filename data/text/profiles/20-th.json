@@ -1,0 +1,8 @@
+{
+  "columns": {
+    "characters": ["title","birthday","affiliation","vision","constellation","description","voice","stories"]
+  },
+  "characters": {
+    "Manekin": ["",null,"——","ไม่มี","——","หุ่นที่แม่มดผู้ใช้นามปากกาว่า \"Octavia\" ฝากฝังไว้ให้คุณและ Paimon ซึ่งถนัดในการสำรวจปริศนา ที่ถูกผนึกอยู่ใน \"แดนอัศจรรย์พันดารา\"",["——","——","——","——"],[]]
+  }
+}

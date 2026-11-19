@@ -1,0 +1,8 @@
+{
+  "columns": {
+    "characters": ["title","birthday","affiliation","vision","constellation","description","voice","stories"]
+  },
+  "characters": {
+    "Manekin": ["",null,"——","없음","——","「옥타비아」라는 필명을 가진 마녀가 당신과 페이몬에게 맡긴 인형. 「별바다 세계」에 숨겨진 비밀을 잘 찾는다",["——","——","——","——"],[]]
+  }
+}

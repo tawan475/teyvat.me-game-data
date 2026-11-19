@@ -1,0 +1,8 @@
+{
+  "columns": {
+    "characters": ["title","birthday","affiliation","vision","constellation","description","voice","stories"]
+  },
+  "characters": {
+    "Manekin": ["",null,"——","Yok","——","\"Octavia\" lakaplı bir cadının Paimon ile sana hediyesi. Bin Yıldız Diyarında saklı gizemleri keşfetmekte yeteneklidir.",["——","——","——","——"],[]]
+  }
+}

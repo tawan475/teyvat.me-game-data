@@ -1,0 +1,68 @@
+{
+  "columns": {
+    "tribalChapters": ["number","name"],
+    "tribes": ["name","title"],
+    "flowerLandTasks": ["name","description"],
+    "flowerLandGroups": ["name"]
+  },
+  "sections": {
+    "tribalChapters": {
+      "1": ["Il Voltafuoco di Yupanqui: Atto I","Un misterioso visitatore di Huitztlan"],
+      "2": ["Il Voltafuoco di Yupanqui: Atto II","Rito dell'eroe"],
+      "3": ["Il Voltafuoco di Yupanqui: Atto III","Il patto di Kinich"],
+      "4": ["Dove tornano le sorgenti: Atto I","Alla ricerca dell'isola misteriosa"],
+      "5": ["Dove tornano le sorgenti: Atto II","La leggenda dell'isola misteriosa"],
+      "6": ["Dove tornano le sorgenti: Atto III","Viaggio all'isola misteriosa"],
+      "7": ["Preghiera propizia alle Cime Crestate: Atto I","Dissonanza di Tepetli"],
+      "8": ["Preghiera propizia alle Cime Crestate: Atto II","Echi afoni"],
+      "9": ["Preghiera propizia alle Cime Crestate: Atto III","Canto melodioso"],
+      "10": ["Le memorie scorrono come i colori: Atto I","Chiamata da parte dei Maestri del Vento della Notte"],
+      "11": ["Le memorie scorrono come i colori: Atto II","\"Colore\" leggendario"],
+      "12": ["Le memorie scorrono come i colori: Atto III","La verità della Battaglia dei sette colori"],
+      "13": ["Fiori che appassiscono, piume che cadono: Atto I","La Senza Ali di Tlalocan"],
+      "14": ["Fiori che appassiscono, piume che cadono: Atto II","Notte prima della prova"],
+      "15": ["Fiori che appassiscono, piume che cadono: Atto III","Ali e pistole"],
+      "16": ["Mistero nel Regno dei funghi: Atto I","Terra dell'Abbondanza ardente"],
+      "17": ["Mistero nel Regno dei funghi: Atto II","Quiete nell'orto"],
+      "18": ["Mistero nel Regno dei funghi: Atto III","Tracce fungine"]
+    },
+    "tribes": {
+      "1": ["Discendenti delle Vette","Huitztlan: Discendenti delle Vette"],
+      "2": ["Popolo delle Sorgenti","Meztli: Popolo delle Sorgenti"],
+      "3": ["Figli degli Echi","Nanatzcayan: Figli degli Echi"],
+      "4": ["Maestri del Vento della Notte","Mictlan: Maestri del Vento della Notte"],
+      "5": ["Clan Piumafiore","Tlalocan: Clan Piumafiore"],
+      "6": ["Comunità dell'Abbondanza","Teteocan: Comunità dell'Abbondanza"]
+    },
+    "flowerLandTasks": {
+      "101": ["","Ha preso un raggio di luna e, in cambio, ti ha donato la \"Grazia della Dea della Luna\"."],
+      "102": ["Il suo passato","Nonostante affermi di essere \"scappata di casa\", sembra serbarne comunque dei bei ricordi."],
+      "103": ["L'artista al fianco della luna (I)","Una piccola pittrice si prodiga per presentarti la sua dea."],
+      "104": ["Sonata al chiaro di luna","La geniale meccanica ha riparato il suo strumento con grande maestria. Ti chiedi che tipo di musica sarà in grado di produrre."],
+      "105": ["Il flebile bagliore del ritorno","\"Mi piace guardare le persone trovare la strada verso il luogo a cui appartengono, la loro casa.\""],
+      "106": ["Possa il chiaro di luna unirci","Possa il chiaro di luna ricongiungerci, sia di giorno che di notte."],
+      "107": ["L'artista al fianco della luna (II)","Agli occhi dell'artista, la Dea della Luna sembra gioiosa."],
+      "108": ["La luna che adorna la notte","La luna sorge e tramonta. La scacchiera riflette le maree della storia."],
+      "109": ["La mutevolezza del chiaro di luna","La luna muta in eterno. Torna di nuovo a giocare di nuovo con le Kuuhenki in futuro!"],
+      "110": ["Sonata al chiaro di luna: Risonanza persistente","Echi di viaggi passati risuonano eternamente nel suo cuore."],
+      "111": ["L'artista al fianco della luna (III)","Si terrà davvero la mostra d'arte sulla luna...?"],
+      "112": ["Un brindisi sotto la luna","\"Qualcosa di non troppo pesante\"... Che genere di bevanda vorrà?"],
+      "113": ["La mutevolezza del chiaro di luna",""],
+      "114": ["Sonata al chiaro di luna: Risonanza persistente",""],
+      "115": ["Un brindisi sotto la luna",""],
+      "116": ["La luna che adorna la notte",""],
+      "117": ["Vieni a giocare con la luna","Mentre il chiaro di luna la avvolge dolcemente, ella riporta Luonnotar in questo mondo ancora una volta."],
+      "118": ["La luna torna a casa","Ora... \"Sono a casa\"."],
+      "119": ["L'artista al fianco della luna (IV)","Dai tratti silenziosi della giovane pittrice, emerge una Colombina, colma di una felicità pressoché sconosciuta."],
+      "120": ["La luna che adorna la notte: Le tre lune","La luna sorge e tramonta. La tavola diventa un'estensione del futuro stesso."],
+      "121": ["Dove si nasconde la luna?","Lei e la sua Kuuhenki hanno sempre saputo come sollevarsi il morale a vicenda."],
+      "122": ["Un regalo da parte sua","Quando la luna tornerà al cielo, dalla sua tenera luce riaffioreranno i radiosi sorrisi dei suoi amici."],
+      "123": ["Eterna come la luna",""]
+    },
+    "flowerLandGroups": {
+      "1": "Cronache lunari: Parte I",
+      "2": "Cronache lunari: Parte II",
+      "3": "Cronache lunari: Parte III"
+    }
+  }
+}

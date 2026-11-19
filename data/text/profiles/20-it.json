@@ -1,0 +1,8 @@
+{
+  "columns": {
+    "characters": ["title","birthday","affiliation","vision","constellation","description","voice","stories"]
+  },
+  "characters": {
+    "Manekin": ["",null,"——","Nessuna","——","Un Manekino che tu e Paimon avete ricevuto in dono da una strega che usa lo pseudonimo di \"Octavia\". È in grado di esplorare i misteri sigillati nel Miliastra Mirabilia.",["——","——","——","——"],[]]
+  }
+}

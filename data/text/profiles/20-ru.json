@@ -1,0 +1,8 @@
+{
+  "columns": {
+    "characters": ["title","birthday","affiliation","vision","constellation","description","voice","stories"]
+  },
+  "characters": {
+    "Manekin": ["",null,"——","Нет","——","Манекен, подаренный вам с Паймон ведьмой под псевдонимом «Октавия». Наделён талантом исследовать тайны, заключённые в Астральном пределе.",["——","——","——","——"],[]]
+  }
+}

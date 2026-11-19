@@ -1,0 +1,58 @@
+{
+  "events": [
+    {
+      "kind": "abundance",
+      "start": "2025-02-03T04:00",
+      "end": "2025-02-10T04:00",
+      "multiplier": 2,
+      "dailyClaims": 3,
+      "version": "5.3",
+      "source": "https://game8.co/games/Genshin-Impact/archives/491944"
+    },
+    {
+      "kind": "abundance",
+      "start": "2025-07-07T04:00",
+      "end": "2025-07-14T04:00",
+      "multiplier": 2,
+      "dailyClaims": 3,
+      "version": "5.7",
+      "source": "https://game8.co/games/Genshin-Impact/archives/491944"
+    },
+    {
+      "kind": "abundance",
+      "start": "2025-11-24T04:00",
+      "end": "2025-12-01T04:00",
+      "multiplier": 2,
+      "dailyClaims": 3,
+      "version": "6.1",
+      "source": "https://gamewith.net/genshin-impact/article/show/58995"
+    },
+    {
+      "kind": "abundance",
+      "start": "2026-03-30T04:00",
+      "end": "2026-04-06T04:00",
+      "multiplier": 2,
+      "dailyClaims": 3,
+      "version": "6.4",
+      "source": "https://genshin-impact.fandom.com/wiki/Overflowing_Abundance/2026-03-30"
+    },
+    {
+      "kind": "abundance",
+      "start": "2026-09-14T04:00",
+      "end": "2026-09-21T04:00",
+      "multiplier": 2,
+      "dailyClaims": 3,
+      "version": "7.0",
+      "source": "https://genshin-impact.fandom.com/wiki/Overflowing_Abundance/2026-09-14"
+    },
+    {
+      "kind": "favor",
+      "start": "2026-10-26T04:00",
+      "end": "2026-11-02T04:00",
+      "multiplier": 2,
+      "dailyClaims": null,
+      "version": "7.1",
+      "source": "https://game8.co/games/Genshin-Impact/archives/504840"
+    }
+  ]
+}

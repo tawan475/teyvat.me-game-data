@@ -1,0 +1,18 @@
+{
+  "columns": {
+    "arLevels": ["unlock"]
+  },
+  "sections": {
+    "arLevels": {
+      "14": "Sistema de encargos y expediciones desbloqueado",
+      "16": "Modo multijugador desbloqueado",
+      "20": "El Mundo subió a Niv. 1;Los monstruos y jefes subieron de nivel;Las recompensas mejoraron\\nRango de Aventura Máx. aumentó a Niv. 25",
+      "26": "Límite de expediciones aumentado",
+      "30": "El Mundo subió a Niv. 3;Los monstruos y jefes subieron de nivel;Las recompensas mejoraron\\nRango de Aventura Máx. aumentó a Niv. 35",
+      "31": "Límite de expediciones aumentado",
+      "36": "Límite de expediciones aumentado",
+      "40": "El Mundo subió de nivel;Los monstruos y jefes subieron de nivel;Las recompensas mejoraron\\nRango de Aventura Máx. aumentó a Niv. 45",
+      "55": "El Mundo subió de nivel;Los monstruos y jefes subieron de nivel;Las recompensas mejoraron\\nRango de Aventura Máx. aumentó a Niv. 60"
+    }
+  }
+}

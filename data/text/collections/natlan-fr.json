@@ -1,0 +1,68 @@
+{
+  "columns": {
+    "tribalChapters": ["number","name"],
+    "tribes": ["name","title"],
+    "flowerLandTasks": ["name","description"],
+    "flowerLandGroups": ["name"]
+  },
+  "sections": {
+    "tribalChapters": {
+      "1": ["Le mnémofeu de Yupanqui - Acte 1","Un mystérieux visiteur de Huitztlan"],
+      "2": ["Le mnémofeu de Yupanqui - Acte 2","Un rituel de héros"],
+      "3": ["Le mnémofeu de Yupanqui - Acte 3","La transaction de Kinich"],
+      "4": ["Où les sources reviennent - Acte 1","Ceux qui cherchent l'île mystérieuse"],
+      "5": ["Où les sources reviennent - Acte 2","La légende de l'île mystérieuse"],
+      "6": ["Où les sources reviennent - Acte 3","Une expédition sur l'île mystérieuse"],
+      "7": ["Prière de bénédiction sur les sommets dentelés - Acte 1","Dissonance tepetli"],
+      "8": ["Prière de bénédiction sur les sommets dentelés - Acte 2","Échos rauques"],
+      "9": ["Prière de bénédiction sur les sommets dentelés - Acte 3","Chant mélodieux"],
+      "10": ["Souvenirs regorgeant de couleurs - Acte 1","L'appel des Maîtres du vent nocturne"],
+      "11": ["Souvenirs regorgeant de couleurs - Acte 2","La « couleur » légendaire"],
+      "12": ["Souvenirs regorgeant de couleurs - Acte 3","La vérité sur la Bataille des sept couleurs"],
+      "13": ["De fleurs fanées et de plumes tombantes - Acte 1","Les sans-ailes des Tlalocans"],
+      "14": ["De fleurs fanées et de plumes tombantes - Acte 2","La nuit d'avant l'épreuve"],
+      "15": ["De fleurs fanées et de plumes tombantes - Acte 3","Fusils et ailes"],
+      "16": ["Le mystère du royaume fongique - Acte 1","Terre ardente d'abondance"],
+      "17": ["Le mystère du royaume fongique - Acte 2","Repos au verger"],
+      "18": ["Le mystère du royaume fongique - Acte 3","Traces fongiques au champ"]
+    },
+    "tribes": {
+      "1": ["Êtres des canopées","Huitztlans : Êtres des canopées"],
+      "2": ["Peuple des sources","Meztlis : Peuple des sources"],
+      "3": ["Enfants des échos","Nanatzcayens : Enfants des échos"],
+      "4": ["Maîtres du vent nocturne","Mictlans : Maîtres du vent nocturne"],
+      "5": ["Clan des fleurplumes","Tlalocans : Clan des fleurplumes"],
+      "6": ["Collectif de l'abondance","Teteocans : Collectif de l'abondance"]
+    },
+    "flowerLandTasks": {
+      "101": ["","Elle a pris le clair de lune et, en retour, vous a donné la faveur de la Déesse de la lune."],
+      "102": ["Son passé","Même si elle a déclaré avoir « fui son foyer », elle semble néanmoins en garder de bons souvenirs."],
+      "103": ["L'artiste aux côtés de la lune (1)","Un jeune peintre fait de son mieux pour vous présenter sa déesse."],
+      "104": ["Sonate au clair de lune","La mécanicienne de génie a réparé son instrument avec une grande ingéniosité. Vous ne pouvez vous empêcher de vous demander quel genre de musique il produira."],
+      "105": ["Lueur du bercail","« J'aime bien voir les gens retrouver le chemin de leur maison, là où est leur place. »"],
+      "106": ["Que le clair de lune nous unisse","Que le clair de lune nous unisse, de jour comme de nuit."],
+      "107": ["L'artiste aux côtés de la lune (2)","La Déesse de la lune dans la vision de l'artiste semble ravie."],
+      "108": ["La lune ornant la nuit","La lune se lève et se couche. Le tableau reflète les marées de l'histoire."],
+      "109": ["Clair de lune aux mille variations","La lune est en perpétuel changement. Revenez vite jouer à d'autres jeux avec les kuuhenkis !"],
+      "110": ["Sonate au clair de lune : Résonance persistante","Les échos des voyages passés resteront à jamais gravés dans son cœur."],
+      "111": ["L'artiste aux côtés de la lune (3)","L'exposition d'art sur la lune aura-t-elle lieu...?"],
+      "112": ["À la lune !","« Quelque chose de pas trop lourd »... Quel genre de boisson recherche-t-elle ?"],
+      "113": ["Clair de lune aux mille variations",""],
+      "114": ["Sonate au clair de lune : Résonance persistante",""],
+      "115": ["À la lune !",""],
+      "116": ["La lune ornant la nuit",""],
+      "117": ["Jeu avec la lune","Alors que le clair de lune l'enveloppe doucement, elle ramène Luonnotar dans ce monde une fois de plus."],
+      "118": ["La lune du retour","Maintenant... « Je suis chez moi. »"],
+      "119": ["L'artiste aux côtés de la lune (4)","Sous les coups de pinceau discrets de la jeune peintre, une Columbina emplie d'un bonheur assez inhabituel prend forme."],
+      "120": ["La lune ornant la nuit : Les trois lunes","La lune se lève et se couche. Le tableau devient le prolongement du futur lui-même."],
+      "121": ["Où la lune se cache","Ses kuuhenkis et elle ont toujours su se remonter mutuellement le moral."],
+      "122": ["Un cadeau qui vient d'elle","Lorsque la lune réapparaîtra dans le ciel, sa douce lumière fera de nouveau resplendir les sourires radieux de ses amis."],
+      "123": ["Éternelle comme la lune",""]
+    },
+    "flowerLandGroups": {
+      "1": "Chroniques séléniques (1)",
+      "2": "Chroniques séléniques (2)",
+      "3": "Chroniques séléniques (3)"
+    }
+  }
+}

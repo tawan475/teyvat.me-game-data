@@ -1,0 +1,8 @@
+{
+  "columns": {
+    "characters": ["title","birthday","affiliation","vision","constellation","description","voice","stories"]
+  },
+  "characters": {
+    "Manekin": ["",null,"——","無","——","「オクタヴィア」を称する魔女があなたとパイモンに託した人形。「星々の幻境」に封じられた秘密を探ることに長けている…",["——","——","——","——"],[]]
+  }
+}

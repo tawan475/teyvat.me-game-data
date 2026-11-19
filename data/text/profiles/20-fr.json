@@ -1,0 +1,8 @@
+{
+  "columns": {
+    "characters": ["title","birthday","affiliation","vision","constellation","description","voice","stories"]
+  },
+  "characters": {
+    "Manekin": ["",null,"...","Aucun","...","Un Manekin qu'une sorcière utilisant le pseudonyme « Octavia » vous a offert, à Paimon et à vous. Il est doué pour explorer les mystères du Paradisia milliastral.",["...","...","...","..."],[]]
+  }
+}

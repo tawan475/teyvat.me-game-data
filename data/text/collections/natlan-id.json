@@ -1,0 +1,68 @@
+{
+  "columns": {
+    "tribalChapters": ["number","name"],
+    "tribes": ["name","title"],
+    "flowerLandTasks": ["name","description"],
+    "flowerLandGroups": ["name"]
+  },
+  "sections": {
+    "tribalChapters": {
+      "1": ["Api Berpaling Yupanqui: Bag. I","Seorang Tamu Misterius dari Huitztlan"],
+      "2": ["Api Berpaling Yupanqui: Bag. II","Upacara Kepahlawanan"],
+      "3": ["Api Berpaling Yupanqui: Bag. III","Kesepakatan Kinich"],
+      "4": ["Ke Mana Mata Air Kembali: Bagian I","Mencari Warga Pulau Misterius"],
+      "5": ["Ke Mana Mata Air Kembali: Bagian II","Legenda Pulau Misterius"],
+      "6": ["Ke Mana Mata Air Kembali: Bagian III","Perjalanan ke Pulau Misterius"],
+      "7": ["Permohonan Berkah, Pengungkapan Puncak: Bagian I","Disonansi Tepetli"],
+      "8": ["Permohonan Berkah, Pengungkapan Puncak: Bagian II","Gema yang Serak"],
+      "9": ["Permohonan Berkah, Pengungkapan Puncak: Bagian III","Nyanyian Merdu"],
+      "10": ["Kenangan Warna yang Mengalir: Bag. I","Panggilan Dari Penguasa Angin Malam"],
+      "11": ["Kenangan Warna yang Mengalir: Bag. II","\"Warna\" Legendaris"],
+      "12": ["Kenangan Warna yang Mengalir: Bag. III","Kebenaran di Balik Perang Tujuh Warna"],
+      "13": ["Kelopak Bunga dan Bulu Sayap yang Berjatuhan: Bag. I","Tlalocan Tanpa Sayap"],
+      "14": ["Kelopak Bunga dan Bulu Sayap yang Berjatuhan: Bag. II","Malam Sebelum Ujian"],
+      "15": ["Kelopak Bunga dan Bulu Sayap yang Berjatuhan: Bag. III","Senapan dan Sayap"],
+      "16": ["Misteri Alam Jamur: Bag. I","Tanah Membara yang Berkelimpahan"],
+      "17": ["Misteri Alam Jamur: Bag. II","Santai di Kebun"],
+      "18": ["Misteri Alam Jamur: Bag. III","Jejak Ladang Jamur"]
+    },
+    "tribes": {
+      "1": ["Scions of the Canopy","Huitztlan - Tirai Daun"],
+      "2": ["People of the Springs","Meztli - Warga Mata Air"],
+      "3": ["Children of Echoes","Nanatzcayan - Putra-Putri Gema"],
+      "4": ["Masters of the Night-Wind","Mictlan - Penguasa Angin Malam"],
+      "5": ["Flower-Feather Clan","Tlalocan - Bunga Bersayap"],
+      "6": ["Berlimpah Jaya","Teteocan - Berlimpah Jaya"]
+    },
+    "flowerLandTasks": {
+      "101": ["","Dia mengambil sebuket cahaya bulan, sebagai gantinya, dia memberikanmu \"Perkenanan Dewi Bulan\"."],
+      "102": ["Masa Lalunya","Ya. Aku memang \"kabur dari rumah\", tapi bagaimanapun juga di sana memang ada kenangan manis yang ditinggalkannya pada masa lalunya."],
+      "103": ["Seniman di Sisi Rembulan (I)","Seorang pelukis cilik berusaha keras untuk memperkenalkan dewa-dewa kepada kalian."],
+      "104": ["Sonata Terang Bulan","Mekanik jenius berhasil memperbaiki alat musiknya yang rusak. Entah suara seperti apa yang akan dihasilkan alat musik ini?"],
+      "105": ["Binar Temaram Kepulangan","\"Aku suka melihat orang-orang menemukan jalan untuk pulang ke rumah mereka.\""],
+      "106": ["Kiranya Terang Bulan Senantiasa Menghubungkan Kita","Kiranya terang bulan senantiasa menghubungkan kita, siang dan malam."],
+      "107": ["Seniman di Sisi Rembulan (II)","Dewi Bulan di mata pelukis cilik, kelihatan sangat bahagia."],
+      "108": ["Purnama Yang Menghiasi Malam","Bulan terbit dan terbenam, papan catur ini bagaikan gambaran perubahan sejarah."],
+      "109": ["Seribu Perubahan Terang Rembulan","Bulan terus berubah, sering main-main sama kuuhenki ya lain kali!"],
+      "110": ["Sonata Terang Bulan: Resonansi Terngiang","Suara-suara perjalanan masa lalu akan bergema di hatinya."],
+      "111": ["Seniman di Sisi Rembulan (III)","Apakah pameran seni di atas bulan akan diadakan ...?"],
+      "112": ["Bersulang di Bawah Rembulan","\"Tidak terlalu berat\" ... Minuman apa yang dia suka ya?"],
+      "113": ["Seribu Perubahan Terang Rembulan",""],
+      "114": ["Sonata Terang Bulan: Resonansi Terngiang",""],
+      "115": ["Bersulang di Bawah Rembulan",""],
+      "116": ["Purnama Yang Menghiasi Malam",""],
+      "117": ["Bermain dengan Bulan","Saat cahaya bulan memandikan dirinya dengan lembut, dia membawa Luonnotar kembali ke dunia ini sekali lagi."],
+      "118": ["Bulan yang Pulang ke Rumah","Sekarang ... \"Aku sudah pulang.\""],
+      "119": ["Seniman di Sisi Rembulan (IV)","Melalui goresan lembut sang pelukis muda, terciptalah sosok Columbina yang dipenuhi kebahagiaan yang tak biasa."],
+      "120": ["Purnama Yang Menghiasi Malam: Tiga Bulan","Bulan terbit dan terbenam, papan catur ini bagaikan perpanjangan dari masa depan."],
+      "121": ["Di Mana Bulan Bersembunyi?","Dia dan kuuhenki-nya selalu tahu cara menyemangati satu dengan lainnya."],
+      "122": ["Hadiah Darinya","Saat bulan kembali ke langit, cahayanya yang lembut akan memantulkan senyum cerah teman-temannya lagi."],
+      "123": ["Layaknya Bulan yang Abadi",""]
+    },
+    "flowerLandGroups": {
+      "1": "Kronik Bulan: Bag I",
+      "2": "Kronik Bulan: Bag II",
+      "3": "Kronik Bulan: Bag III"
+    }
+  }
+}

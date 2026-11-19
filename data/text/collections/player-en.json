@@ -1,0 +1,18 @@
+{
+  "columns": {
+    "arLevels": ["unlock"]
+  },
+  "sections": {
+    "arLevels": {
+      "14": "Commission & Dispatch system unlocked",
+      "16": "Co-Op system unlocked",
+      "20": "World Level increased to Lv. 1;Monster and Boss levels increased;Reward drops upgraded\\nMax Adventure Rank increased to 25",
+      "26": "Expedition Dispatch Limit Increased",
+      "30": "World Level increased to Lv. 3;Monster and Boss levels increased;Reward drops upgraded\\nMax Adventure Rank increased to 35",
+      "31": "Expedition Dispatch Limit Increased",
+      "36": "Expedition Dispatch Limit Increased",
+      "40": "World Level increased; Monster and Boss levels increased; Reward drops upgraded\\nMax Adventure Rank increased to 45",
+      "55": "World Level increased;Monster and Boss levels increased;Reward drops upgraded\\nMax Adventure Rank increased to 60"
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "columns": {
+    "tribalChapters": ["number","name"],
+    "tribes": ["name","title"],
+    "flowerLandTasks": ["name","description"],
+    "flowerLandGroups": ["name"]
+  },
+  "sections": {
+    "tribalChapters": {
+      "1": ["Yupanqui'nin Bedel Ateşi: Sahne I","Huitztlan'dan Gelen Gizemli Misafir"],
+      "2": ["Yupanqui'nin Bedel Ateşi: Sahne II","Bir Kahramanın Ayini"],
+      "3": ["Yupanqui'nin Bedel Ateşi: Sahne III","Kinich'in Anlaşması"],
+      "4": ["Kaplıcaların Kavuştuğu Yer: Sahne I","Gizemli Adayı Arayanlar"],
+      "5": ["Kaplıcaların Kavuştuğu Yer: Sahne II","Gizemli Ada Efsanesi"],
+      "6": ["Kaplıcaların Kavuştuğu Yer: Sahne III","Gizemli Adaya Yolculuk"],
+      "7": ["Yüksek Tepelere Yapılan Lütuf Duaları: Sahne I","Tepetlilerle Anlaşmazlık"],
+      "8": ["Yüksek Tepelere Yapılan Lütuf Duaları: Sahne II","Boğuk Yankılar"],
+      "9": ["Yüksek Tepelere Yapılan Lütuf Duaları: Sahne III","Melodik Şarkı"],
+      "10": ["Renkle Akan Anılar: Sahne I","Gece Rüzgarının Ustalarından Bir Çağrı"],
+      "11": ["Renkle Akan Anılar: Sahne II","Efsanevi \"Renk\""],
+      "12": ["Renkle Akan Anılar: Sahne III","Yedi Renk Savaşı Hakkındaki Gerçek"],
+      "13": ["Solan Çiçekler ve Dökülen Tüylere Dair: Sahne I","Tlalocan'ın Kanatsızı"],
+      "14": ["Solan Çiçekler ve Dökülen Tüylere Dair: Sahne II","İmtihandan Önceki Gece"],
+      "15": ["Solan Çiçekler ve Dökülen Tüylere Dair: Sahne III","Silahlar ve Kanatlar"],
+      "16": ["Mantar Diyarının Gizemi: Sahne I","Ateşli Bereket Diyarı"],
+      "17": ["Mantar Diyarının Gizemi: Sahne II","Bahçede İstirahat"],
+      "18": ["Mantar Diyarının Gizemi: Sahne III","Tarladaki Mantar İzleri"]
+    },
+    "tribes": {
+      "1": ["Gök Kubbenin Evlatları","Huitztlan: Gök Kubbenin Evlatları"],
+      "2": ["Kaplıca Halkı","Meztli: Kaplıca Halkı"],
+      "3": ["Yankıların Çocukları","Nanatzcayan: Yankıların Çocukları"],
+      "4": ["Gece Rüzgarının Ustaları","Mictlan: Gece Rüzgarının Ustaları"],
+      "5": ["Çiçek Tüyü Klanı","Tlalocan: Çiçek Tüyü Klanı"],
+      "6": ["Bereket Kolektifi","Teteocan: Bereket Kolektifi"]
+    },
+    "flowerLandTasks": {
+      "101": ["","Bir tutam ay ışığı aldı ve karşılığında sana \"Ay Tanrıçası'nın Lütfu\"nu verdi."],
+      "102": ["Onun Geçmişi","\"Evden kaçtığını\" söylemiş olsa da hâlâ oraya dair güzel anıları var."],
+      "103": ["Aya Refakat Eden Sanatçı (I)","Genç bir ressam, sana tanrıçasını tanıtmak için elinden geleni yapıyor."],
+      "104": ["Mehtap Sonatı","Dahi tamirci, enstrümanını büyük bir ustalıkla onardı. Acaba şimdi nasıl eserler üretecek?"],
+      "105": ["Evin Soluk Işıltısı","\"İnsanların eve, ait oldukları yere dönüş yolunu bulmalarını izlemek hoşuma gidiyor.\""],
+      "106": ["Ay Işığı Bir Araya Getirsin Bizi","İster gündüz ister gece vakti, ay ışığı bir araya getirsin bizi."],
+      "107": ["Aya Refakat Eden Sanatçı (II)","Ay Tanrıçası, sanatçının gözünde çok mutlu görünüyor."],
+      "108": ["Geceyi Süsleyen Ay","Ay doğar ve batar. Oyun tahtası tarihin gelgitlerini yansıtır."],
+      "109": ["Değişen Ay Işığı","Ay sürekli suret değiştirir. Kuuhenki ile oyun oynamaya yine gel!"],
+      "110": ["Mehtap Sonatı: Kalıcı Sesler","Geçmiş yolculukların yankılarını sonsuza dek kalbinde taşıyacak."],
+      "111": ["Aya Refakat Eden Sanatçı (III)","Ayda sanat sergisi düzenlenecek mi?"],
+      "112": ["Ay Altında Kalkan Kadeh","\"Çok ağır olmasın\"... Nasıl bir içki istiyor acaba?"],
+      "113": ["Değişen Ay Işığı",""],
+      "114": ["Mehtap Sonatı: Kalıcı Sesler",""],
+      "115": ["Ay Altında Kalkan Kadeh",""],
+      "116": ["Geceyi Süsleyen Ay",""],
+      "117": ["Ay ile Oyna","Ay ışığı onun etrafında hafifçe süzülürken bir kez daha Luonnotar'ı bu dünyaya getiriyor."],
+      "118": ["Yuvaya Dönen Ay","Artık... \"Eve döndüm.\""],
+      "119": ["Aya Refakat Eden Sanatçı (IV)","Genç ressamın sessiz fırça darbeleriyle, alışılmadık bir mutluluk hissiyle dolan bir Columbina hayat bulur."],
+      "120": ["Geceyi Süsleyen Ay: Üç Ay","Ay doğar ve batar. Tahta, geleceğin bir uzantısı haline gelir."],
+      "121": ["Ay Nereye Saklandı?","O ve Kuuhenkiler birbirlerinin moralini nasıl yükselteceğini hep iyi bilmişlerdir."],
+      "122": ["Ondan Gelen Hediye","Ay gökyüzüne geri döndüğünde onun nazik ışığı, arkadaşlarının parlak gülümsemelerinin tekrar ortaya çıkmasını sağlayacak."],
+      "123": ["Ay Kadar Ebedi",""]
+    },
+    "flowerLandGroups": {
+      "1": "Mehtap Günlükleri: Bölüm I",
+      "2": "Mehtap Günlükleri: Bölüm II",
+      "3": "Mehtap Günlükleri: Bölüm III"
+    }
+  }
+}

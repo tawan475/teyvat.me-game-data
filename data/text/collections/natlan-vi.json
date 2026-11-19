@@ -1,0 +1,68 @@
+{
+  "columns": {
+    "tribalChapters": ["number","name"],
+    "tribes": ["name","title"],
+    "flowerLandTasks": ["name","description"],
+    "flowerLandGroups": ["name"]
+  },
+  "sections": {
+    "tribalChapters": {
+      "1": ["Hồi Hỏa Của Yupanqui - Màn 1","Vị Khách Bí Ẩn Của Huitztlan"],
+      "2": ["Hồi Hỏa Của Yupanqui - Màn 2","Nghi Thức Anh Hùng"],
+      "3": ["Hồi Hỏa Của Yupanqui - Màn 3","Giao Dịch Của Kinich"],
+      "4": ["Nơi Suối Nước Trở Về - Màn 1","Người Tìm Đảo Thần Bí"],
+      "5": ["Nơi Suối Nước Trở Về - Màn 2","Truyền Thuyết Về Đảo Thần Bí"],
+      "6": ["Nơi Suối Nước Trở Về - Màn 3","Hành Trình Đến Đảo Thần Bí"],
+      "7": ["Cầu Nguyện Chúc Phúc, Kể Với Đỉnh Núi - Màn 1","Tiếng Vang Lạ Của Tepetli"],
+      "8": ["Cầu Nguyện Chúc Phúc, Kể Với Đỉnh Núi - Màn 2","Tiếng Vọng Thầm Thì"],
+      "9": ["Cầu Nguyện Chúc Phúc, Kể Với Đỉnh Núi - Màn 3","Ngâm Nga Trầm Bổng"],
+      "10": ["Hồi Ức Nhuốm Sắc Màu - Màn 1","Sứ Mệnh Đến Từ Chủ Nhân Gió Đêm"],
+      "11": ["Hồi Ức Nhuốm Sắc Màu - Màn 2","\"Màu Sắc\" Trong Truyền Thuyết"],
+      "12": ["Hồi Ức Nhuốm Sắc Màu - Màn 3","Chân Tướng Thất Sắc Chiến"],
+      "13": ["Khi Hoa Tàn Và Lông Vũ Rơi - Màn 1","Người Mất Cánh Của Tlalocan"],
+      "14": ["Khi Hoa Tàn Và Lông Vũ Rơi - Màn 2","Đêm Trước Ngày Thử Thách"],
+      "15": ["Khi Hoa Tàn Và Lông Vũ Rơi - Màn 3","Súng Và Cánh"],
+      "16": ["Loài Nấm Diệu Kỳ - Màn 1","Vùng Đất Trù Phú Nóng Rực"],
+      "17": ["Loài Nấm Diệu Kỳ - Màn 2","Nghỉ Ngơi Trong Vườn Quả"],
+      "18": ["Loài Nấm Diệu Kỳ - Màn 3","Hơi Nấm Giữa Đồng Ruộng"]
+    },
+    "tribes": {
+      "1": ["Dòng Dõi Vườn Treo","Huitztlan - Dòng Dõi Vườn Treo"],
+      "2": ["Cư Dân Suối Nước","Meztli - Cư Dân Suối Nước"],
+      "3": ["Con Của Tiếng Vang","Nanatzcayan - Con Của Tiếng Vang"],
+      "4": ["Chủ Nhân Gió Đêm","Mictlan - Chủ Nhân Gió Đêm"],
+      "5": ["Hội Hoa Vũ","Tlalocan - Hội Hoa Vũ"],
+      "6": ["Cộng Đồng Trù Phú","Teteocan - Cộng Đồng Trù Phú"]
+    },
+    "flowerLandTasks": {
+      "101": ["","Cô ấy lấy một tia sáng của ánh trăng và đổi lại, đáp lễ bằng \"chúc phúc của Nguyệt Thần\"."],
+      "102": ["Quá Khứ Của Cô Ấy","Tuy là \"bỏ nhà ra đi\", nhưng trong quá khứ của cô ấy, dường như cũng đọng lại những hồi ức vui vẻ."],
+      "103": ["Họa Sĩ Nhỏ Bên Ánh Trăng I","Có một họa sĩ nhỏ đã rất cố gắng giới thiệu thần linh của nó cho mọi người."],
+      "104": ["Sonata Ánh Trăng","Thợ cơ khí thiên tài tay nghề tinh xảo, đã sửa cây đàn bị hỏng cho cô ấy. Không biết sau này cây đàn sẽ phát ra âm thanh như thế nào nhỉ?"],
+      "105": ["Ánh Sáng Dẫn Về Nhà","\"Tôi thích nhìn người khác tìm thấy đường trở về ngôi nhà thuộc về họ.\""],
+      "106": ["Ánh Trăng Kết Nối Chúng Ta","Ánh trăng sẽ kết nối chúng ta, bất kể ngày đêm."],
+      "107": ["Họa Sĩ Nhỏ Bên Ánh Trăng II","Nguyệt Thần trong mắt họa sĩ nhỏ trông có vẻ rất vui."],
+      "108": ["Ánh Trăng Trên Bầu Trời Đêm","Trăng mọc rồi lặn, bàn cờ chính là bản thu nhỏ của lịch sử."],
+      "109": ["Sắc Trăng Biến Hóa","Ánh trăng muôn hình vạn trạng, sau này cũng thường xuyên đến tìm các Kuuhenki chơi nhé!"],
+      "110": ["Sonata Ánh Trăng - Vang Xa","Âm thanh từ hành trình trong quá khứ cũng sẽ để lại tiếng vang trong lòng cô."],
+      "111": ["Họa Sĩ Nhỏ Bên Ánh Trăng III","Liệu triển lãm tranh trên mặt trăng, có được tổ chức không nhỉ..."],
+      "112": ["Thức Uống Dưới Trăng","\"Không được quá nặng nề\"... rốt cuộc cô ấy thích loại thức uống nào nhỉ?"],
+      "113": ["Sắc Trăng Biến Hóa",""],
+      "114": ["Sonata Ánh Trăng - Vang Xa",""],
+      "115": ["Thức Uống Dưới Trăng",""],
+      "116": ["Ánh Trăng Trên Bầu Trời Đêm",""],
+      "117": ["Vui Đùa Cùng Trăng","Ánh trăng dịu dàng buông xuống, cô ấy đã đưa Luonnotar trở lại thế giới này."],
+      "118": ["Mặt Trăng Trở Về","Bây giờ... \"Tôi về nhà rồi.\""],
+      "119": ["Họa Sĩ Nhỏ Bên Ánh Trăng IV","Dưới ngòi bút của họa sĩ nhỏ, đã phác họa một Columbina chưa từng hạnh phúc đến thế."],
+      "120": ["Ánh Trăng Trên Bầu Trời Đêm - Ba Mặt Trăng","Trăng mọc rồi lặn, bàn cờ cũng chính là sự mở rộng của tương lai."],
+      "121": ["Mặt Trăng Trốn Nơi Đâu","Cô ấy và các Kuuhenki luôn biết cách khiến nhau vui vẻ."],
+      "122": ["Món Quà Của Cô Ấy","Khi vầng trăng lại mọc lên cao, ánh sáng dịu dàng của cô ấy sẽ điểm tô nụ cười của bạn bè."],
+      "123": ["Vĩnh Hằng Như Trăng",""]
+    },
+    "flowerLandGroups": {
+      "1": "Sử Ký Bên Trăng I",
+      "2": "Sử Ký Bên Trăng II",
+      "3": "Sử Ký Bên Trăng III"
+    }
+  }
+}

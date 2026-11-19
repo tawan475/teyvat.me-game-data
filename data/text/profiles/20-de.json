@@ -1,0 +1,8 @@
+{
+  "columns": {
+    "characters": ["title","birthday","affiliation","vision","constellation","description","voice","stories"]
+  },
+  "characters": {
+    "Manekin": ["",null,"——","Leer","——","Eine Puppe, die die Hexe, die sich „Octavia“ nennt, dir und Paimon anvertraut hat. Sie ist gut im Ergründen der Geheimnisse von Miliastra Wonderland.",["——","——","——","——"],[]]
+  }
+}

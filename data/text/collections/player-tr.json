@@ -1,0 +1,18 @@
+{
+  "columns": {
+    "arLevels": ["unlock"]
+  },
+  "sections": {
+    "arLevels": {
+      "14": "Özel Görev ve Keşif sistemi açıldı.",
+      "16": "Eşli sistem açıldı.",
+      "20": "Dünya Seviyesi 1'e yükseldi;Canavar ve Boss Düşmanların seviyesi yükseldi;Düşen ödüller geliştirildi.\\nMaksimum Macera Rütbesi 25'e yükseldi.",
+      "26": "Keşif Gönderim Sınırı Yükseltildi",
+      "30": "Dünya Seviyesi 3'e yükseldi;Canavar ve Boss Düşmanların seviyesi yükseldi;Düşen ödüller geliştirildi.\\nMaksimum Macera Rütbesi 35'e yükseldi.",
+      "31": "Keşif Gönderim Sınırı Yükseltildi",
+      "36": "Keşif Gönderim Sınırı Yükseltildi",
+      "40": "Dünya Seviyesi yükseldi; Canavar ve Boss Düşmanların seviyesi yükseldi; Düşen ödüller geliştirildi.\\nMaksimum Macera Rütbesi 45'e yükseldi.",
+      "55": "Dünya Seviyesi yükseldi;Canavar ve Boss Düşmanların seviyesi yükseldi. Düşen ödüller geliştirildi.\\nMaksimum Macera Rütbesi 60'a yükseldi."
+    }
+  }
+}

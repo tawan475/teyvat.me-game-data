@@ -1,0 +1,8 @@
+{
+  "columns": {
+    "characters": ["title","birthday","affiliation","vision","constellation","description","voice","stories"]
+  },
+  "characters": {
+    "Manekin": ["",null,"——","無","——","筆名「歐科塔維亞」的魔女託付給你/妳和派蒙的人偶，善於探索「千星奇域」中封存的奧秘。",["——","——","——","——"],[]]
+  }
+}

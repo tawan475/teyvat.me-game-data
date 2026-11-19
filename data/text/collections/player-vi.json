@@ -1,0 +1,18 @@
+{
+  "columns": {
+    "arLevels": ["unlock"]
+  },
+  "sections": {
+    "arLevels": {
+      "14": "Mở khóa hệ thống Ủy Thác và Phái Đi",
+      "16": "Mở khóa hệ thống nhiều người chơi",
+      "20": "Cấp thế giới tăng đến Cấp 1;Tăng cấp quái và thủ lĩnh;Tăng thưởng rơi ra\\Giới hạn Hạng Mạo Hiểm tăng đến cấp 25",
+      "26": "Tăng giới hạn phái đi thám hiểm",
+      "30": "Cấp thế giới tăng đến Cấp 3;Tăng cấp quái và thủ lĩnh;Tăng thưởng rơi ra\\Giới hạn Hạng Mạo Hiểm tăng đến cấp 35",
+      "31": "Tăng giới hạn phái đi thám hiểm",
+      "36": "Tăng giới hạn phái đi thám hiểm",
+      "40": "Tăng cấp thế giới; Tăng cấp quái và thủ lĩnh; Tăng thưởng rơi ra\\nGiới hạn Hạng Mạo Hiểm tăng đến cấp 45",
+      "55": "Tăng cấp thế giới;Tăng cấp quái và thủ lĩnh;Tăng thưởng rơi ra\\nGiới hạn Hạng Mạo Hiểm tăng đến cấp 60"
+    }
+  }
+}

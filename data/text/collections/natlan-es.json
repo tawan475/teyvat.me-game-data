@@ -1,0 +1,68 @@
+{
+  "columns": {
+    "tribalChapters": ["number","name"],
+    "tribes": ["name","title"],
+    "flowerLandTasks": ["name","description"],
+    "flowerLandGroups": ["name"]
+  },
+  "sections": {
+    "tribalChapters": {
+      "1": ["El Fuego Reminiscente de Yupanqui: acto I","Un visitante misterioso de Huitztlán"],
+      "2": ["El Fuego Reminiscente de Yupanqui: acto II","La ceremonia del héroe"],
+      "3": ["El Fuego Reminiscente de Yupanqui: acto III","El trato de Kinich"],
+      "4": ["Donde retornan los manantiales: acto I","En busca de la isla misteriosa"],
+      "5": ["Donde retornan los manantiales: acto II","La leyenda de la isla misteriosa"],
+      "6": ["Donde retornan los manantiales: acto III","Viaje a la isla misteriosa"],
+      "7": ["Un deseo para las montañas: acto I","La disonancia de Tepetli"],
+      "8": ["Un deseo para las montañas: acto II","Ecos apagados"],
+      "9": ["Un deseo para las montañas: acto III","Canto melodioso"],
+      "10": ["Recuerdos llenos de color: acto I","La misión de los Augures Vientonocturno"],
+      "11": ["Recuerdos llenos de color: acto II","El color de las leyendas"],
+      "12": ["Recuerdos llenos de color: acto III","La verdad de la Batalla de los Siete Colores"],
+      "13": ["De flores marchitas y plumas caídas: acto I","Los “sin alas” de Tlalocán"],
+      "14": ["De flores marchitas y plumas caídas: acto II","La víspera de la prueba"],
+      "15": ["De flores marchitas y plumas caídas: acto III","Pistolas y alas"],
+      "16": ["Fantasía fúngica: acto I","Ardiente feracidad"],
+      "17": ["Fantasía fúngica: acto II","Reposo en el huerto"],
+      "18": ["Fantasía fúngica: acto III","Rastros fúngicos en la campiña"]
+    },
+    "tribes": {
+      "1": ["Retoños Arbóreos","Huitztlán: Retoños Arbóreos"],
+      "2": ["Pueblo de los Manantiales","Meztli: Pueblo de los Manantiales"],
+      "3": ["Vástagos del Eco","Nanatzcayan: Vástagos del Eco"],
+      "4": ["Augures Vientonocturno","Mictlán: Augures Vientonocturno"],
+      "5": ["Tribu Plumaflora","Tlalocán: Tribu Plumaflora"],
+      "6": ["Comunidad de la Feracidad","Teteocán: Comunidad de la Feracidad"]
+    },
+    "flowerLandTasks": {
+      "101": ["","Ella sacó un rayo de luz lunar y, a cambio, te otorgó la gracia de la Diosa Lunar."],
+      "102": ["Su pasado","Aunque tuvo que abandonar su hogar, parece que también conserva algunos recuerdos felices de su pasado."],
+      "103": ["La pequeña pintora que acompañaba a la luna (I)","Una pequeña pintora se esforzó mucho para presentarles a su diosa."],
+      "104": ["La sonata de la luz lunar","Con sus increíbles capacidades, el genio de la mecánica reparó la lira que ella había roto. ¿Cómo sonará su música ahora?"],
+      "105": ["La tenue luz que vuelve a casa","“Me gusta ver a la gente encontrar el camino de vuelta a casa, de vuelta a su hogar”."],
+      "106": ["Que la luz de la luna nos una","Que la luz de la luna nos una tanto en el día como en la noche."],
+      "107": ["La pequeña pintora que acompañaba a la luna (II)","La Diosa Lunar parece muy feliz a ojos de la pequeña pintora."],
+      "108": ["Las lunas del cielo nocturno","La luna se alza y se pone. El tablero es un reflejo de la historia."],
+      "109": ["La cambiante luz lunar","La luz lunar está en constante cambio, ¡pero no dudes en venir a jugar con las kuuhenki cuando tengas la ocasión!"],
+      "110": ["La sonata de la luz lunar: Notas persistentes","Las distantes melodías de los viajes del pasado resuenan en su corazón."],
+      "111": ["La pequeña pintora que acompañaba a la luna (III)","¿Habrá una exposición de arte en la luna?..."],
+      "112": ["Un trago bajo la luna","“Que no sea demasiado pesado”... ¿Qué tipo de bebida querrá?"],
+      "113": ["La cambiante luz lunar",""],
+      "114": ["La sonata de la luz lunar: Notas persistentes",""],
+      "115": ["Un trago bajo la luna",""],
+      "116": ["Las lunas del cielo nocturno",""],
+      "117": ["Esparcimiento lunar","La luz de la luna cae suavemente a su alrededor y trae de vuelta a la luonnotar a este mundo una vez más."],
+      "118": ["La luna que regresa a su hogar","Ahora... “estoy en casa”."],
+      "119": ["La pequeña pintora que acompañaba a la luna (IV)","A través de las silenciosas pinceladas de la joven pintora, la imagen de una extrañamente feliz Colombina aparece en el lienzo."],
+      "120": ["Las lunas del cielo nocturno: Tres eran","La luna se alza y se pone. El tablero se convierte en una extensión del futuro en sí mismo."],
+      "121": ["¿Dónde se esconde la luna?","Ella y sus kuuhenki siempre han sabido cómo animarse mutuamente."],
+      "122": ["Un regalo de su parte","Cuando la luna regresa al cielo, su suave luz ilumina una vez más las brillantes sonrisas de sus amigos."],
+      "123": ["La eternidad de la luna",""]
+    },
+    "flowerLandGroups": {
+      "1": "Anécdotas selénicas (I)",
+      "2": "Anécdotas selénicas (II)",
+      "3": "Anécdotas selénicas (III)"
+    }
+  }
+}

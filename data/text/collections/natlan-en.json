@@ -1,0 +1,68 @@
+{
+  "columns": {
+    "tribalChapters": ["number","name"],
+    "tribes": ["name","title"],
+    "flowerLandTasks": ["name","description"],
+    "flowerLandGroups": ["name"]
+  },
+  "sections": {
+    "tribalChapters": {
+      "1": ["Yupanqui's Turnfire: Act I","A Mysterious Visitor From Huitztlan"],
+      "2": ["Yupanqui's Turnfire: Act II","A Hero's Rite"],
+      "3": ["Yupanqui's Turnfire: Act III","Kinich's Deal"],
+      "4": ["Where the Springs Return: Act I","Those Searching for the Mysterious Island"],
+      "5": ["Where the Springs Return: Act II","The Legend of the Mysterious Island"],
+      "6": ["Where the Springs Return: Act III","Journey to the Mysterious Island"],
+      "7": ["A Prayer for Blessings, Told to Crested Peaks: Act I","Tepetli Dissonance"],
+      "8": ["A Prayer for Blessings, Told to Crested Peaks: Act II","Hoarse Echoes"],
+      "9": ["A Prayer for Blessings, Told to Crested Peaks: Act III","Melodious Chant"],
+      "10": ["Memories Flowing With Color: Act I","Calling from the Masters of the Night-Wind"],
+      "11": ["Memories Flowing With Color: Act II","Legendary \"Color\""],
+      "12": ["Memories Flowing With Color: Act III","The Truth of the Battle of Seven Colors"],
+      "13": ["Of Fading Flowers and Falling Feathers: Act I","The Wingless One of Tlalocan"],
+      "14": ["Of Fading Flowers and Falling Feathers: Act II","The Night Before the Trial"],
+      "15": ["Of Fading Flowers and Falling Feathers: Act III","Guns and Wings"],
+      "16": ["Mushroom Realm Mystery: Act I","Ardent Land of Plenty"],
+      "17": ["Mushroom Realm Mystery: Act II","Orchard Repose"],
+      "18": ["Mushroom Realm Mystery: Act III","Field Fungal Traces"]
+    },
+    "tribes": {
+      "1": ["Scions of the Canopy","Huitztlan: Scions of the Canopy"],
+      "2": ["People of the Springs","Meztli: People of the Springs"],
+      "3": ["Children of Echoes","Nanatzcayan: Children of Echoes"],
+      "4": ["Masters of the Night-Wind","Mictlan: Masters of the Night-Wind"],
+      "5": ["Flower-Feather Clan","Tlalocan: Flower-Feather Clan"],
+      "6": ["Collective of Plenty","Teteocan: Collective of Plenty"]
+    },
+    "flowerLandTasks": {
+      "101": ["","She took a beam of moonlight and, in return, bestowed you with the \"Moon Goddess's Favor.\""],
+      "102": ["Her Past","Though she claims to have \"run away from home,\" she seems to have some fond memories of it all the same."],
+      "103": ["The Artist By the Moon's Side (I)","A young painter tries its best to introduce you to its goddess."],
+      "104": ["Moonlight Sonata","The genius mechanic repaired her broken instrument with great skill. You can't help but wonder what kind of music she'll produce."],
+      "105": ["Homecoming's Faint Glow","\"I like watching people find their way back home, to the place where they belong.\""],
+      "106": ["May the Moonlight Connect Us","Come night or day, may the moonlight connect us."],
+      "107": ["The Artist By the Moon's Side (II)","In the artist's eyes, the Moon Goddess appears most joyful."],
+      "108": ["The Moon Adorning the Night","The moon rises and sets. The board mirrors the tides of history."],
+      "109": ["Shifting Moonlight","The moon shifts eternal. Come back and play with the kuuhenki again in the future!"],
+      "110": ["Moonlight Sonata: Lingering Resonance","Echoes of journeys past will forever linger in her heart."],
+      "111": ["The Artist By the Moon's Side (III)","Will the art exhibition on the moon take place...?"],
+      "112": ["A Toast Beneath the Moon","\"Something that isn't too heavy\"... What kind of drink could she want?"],
+      "113": ["Shifting Moonlight",""],
+      "114": ["Moonlight Sonata: Lingering Resonance",""],
+      "115": ["A Toast Beneath the Moon",""],
+      "116": ["The Moon Adorning the Night",""],
+      "117": ["Come Play With the Moon","As the moonlight settles softly around her, she brings Luonnotar back into this world once more."],
+      "118": ["The Homebound Moon","Now... \"I am home.\""],
+      "119": ["The Artist By the Moon's Side (IV)","Through the young painter's quiet strokes, a Columbina filled with a rather unfamiliar-feeling happiness comes into being."],
+      "120": ["The Moon Adorning the Night: The Three Moons","The moon rises and sets. The board becomes an extension of the future itself."],
+      "121": ["Where Does the Moon Hide?","She and her kuuhenki have always known how to lift each other's spirits."],
+      "122": ["A Gift From Her","When the moon returns to the sky, her tender light will once again bring out the bright smiles of her friends."],
+      "123": ["Everlasting as the Moon",""]
+    },
+    "flowerLandGroups": {
+      "1": "Selenic Chronicles: Part I",
+      "2": "Selenic Chronicles: Part II",
+      "3": "Selenic Chronicles: Part III"
+    }
+  }
+}

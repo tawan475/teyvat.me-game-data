@@ -1,0 +1,68 @@
+{
+  "columns": {
+    "tribalChapters": ["number","name"],
+    "tribes": ["name","title"],
+    "flowerLandTasks": ["name","description"],
+    "flowerLandGroups": ["name"]
+  },
+  "sections": {
+    "tribalChapters": {
+      "1": ["Têmpera de Yunpanqui: Ato I","Um Visitante Misterioso de Huitztlan"],
+      "2": ["Têmpera de Yunpanqui: Ato II","Ritual de um Herói"],
+      "3": ["Têmpera de Yunpanqui: Ato III","Acordo de Kinich"],
+      "4": ["Onde as Nascentes Retornam: Ato I","Aqueles Procurando Pela Ilha Misteriosa"],
+      "5": ["Onde as Nascentes Retornam: Ato II","A Lenda da Ilha Misteriosa"],
+      "6": ["Onde as Nascentes Retornam: Ato III","Jornada na Ilha Misteriosa"],
+      "7": ["Uma Oração por Bênçãos para os Picos: Ato I","Dissonância Tepetli"],
+      "8": ["Uma Oração por Bênçãos para os Picos: Ato II","Eco Silencioso"],
+      "9": ["Uma Oração por Bênçãos para os Picos: Ato III","Canto Melodioso"],
+      "10": ["Memórias Fluindo Com Cores - Ato I","Chamado dos Mestres do Vento Noturno"],
+      "11": ["Memórias Fluindo Com Cores - Ato II","\"Cor\" Lendária"],
+      "12": ["Memórias Fluindo Com Cores - Ato III","A Verdade da Batalha das Sete Cores"],
+      "13": ["Flores Desvanecentes e Penas Caindo - Ato I","A Desalada de Tlalocan"],
+      "14": ["Flores Desvanecentes e Penas Caindo - Ato II","A Noite Antes do Julgamento"],
+      "15": ["Flores Desvanecentes e Penas Caindo - Ato III","Armas e Asas"],
+      "16": ["Maravilhas do Reino Fúngico - Ato I","Terra Ardente e de Fartura"],
+      "17": ["Maravilhas do Reino Fúngico: Ato II","Repouso no Pomar"],
+      "18": ["Maravilhas do Reino Fúngico: Ato III","Rastros Fúngicos"]
+    },
+    "tribes": {
+      "1": ["Descendentes das Copas","Huitztlan: Descendentes das Copas"],
+      "2": ["Povo das Termas","Meztli: Povo das Termas"],
+      "3": ["Filhos dos Ecos","Nanatzcayan: Filhos dos Ecos"],
+      "4": ["Mestres do Vento Noturno","Mictlan: Mestres do Vento Noturno"],
+      "5": ["Clã das Plumas de Flores","Tlalocan: Clã das Plumas de Flores"],
+      "6": ["Coletivo da Fartura","Teteocan: Coletivo da Fartura"]
+    },
+    "flowerLandTasks": {
+      "101": ["","Ela pegou o luar, e em troca, te entregou a \"Graça da Deusa da Lua\"."],
+      "102": ["Seu Passado","Apesar dela ter dito que ela \"fugiu de casa\", ela ainda assim possui algumas memórias preciosas de lá."],
+      "103": ["O Artista ao Lado da Lua - I","Um jovem pintor dá o seu melhor para te apresentar a sua deusa."],
+      "104": ["Sonata do Luar","A mecânica gênio reparou seu instrumento com grande engenhosidade. Você não consegue evitar de pensar que tipo de música ele produzirá."],
+      "105": ["Brilho Discreto do Retorno","\"É como observar as pessoas encontrarem seu caminho de volta para casa, ao local que pertencem.\""],
+      "106": ["Que a Luz do Luar Nos Conecte","Seja noite ou dia, que a Luz do Luar nos conecte."],
+      "107": ["O Artista ao Lado da Lua - II","A deusa da lua na visão do artista parece encantada."],
+      "108": ["A Lua que Adorna a Noite","A lua nasce e se põe. O tabuleiro reflete as marés da história."],
+      "109": ["Luar Mutável","A lua está sempre mudando. Venha jogar mais partidas com kuuhenki no futuro!"],
+      "110": ["Sonata do Luar: Ressonância Persistente","Ecos de jornadas passadas permanecerão para sempre em seu coração."],
+      "111": ["O Artista ao Lado da Lua - III","Será que a exposição de arte na lua aconteceria...?"],
+      "112": ["Um Brinde Sob a Lua","\"Algo que não seja muito forte\"... Que tipo de bebida será que ela procura?"],
+      "113": ["Luar Mutável",""],
+      "114": ["Sonata do Luar: Ressonância Persistente",""],
+      "115": ["Um Brinde Sob a Lua",""],
+      "116": ["A Lua que Adorna a Noite",""],
+      "117": ["Venha Brincar com a Lua","Conforme a luz do luar se acomoda suavemente ao redor dela, ela traz Luonnotar de volta a este mundo mais uma vez."],
+      "118": ["A Lua que Volta para Casa","Agora... \"Estou em casa.\""],
+      "119": ["O Artista ao Lado da Lua - IV","Através das pinceladas silenciosas do jovem pintor, uma Columbina repleta de uma felicidade desconhecida, ganha vida."],
+      "120": ["A Lua que Adorna a Noite - As Três Luas","A lua nasce e se põe. O tabuleiro se torna uma extensão do próprio futuro."],
+      "121": ["Onde a Lua se Esconde?","Ela e seu kuuhenki sempre souberam como animar um ao outro."],
+      "122": ["Um Presente Dela","Quando a lua retornar ao céu, sua luz gentil irá novamente refletir os sorrisos brilhantes de seus amigos."],
+      "123": ["Eterna como a Lua",""]
+    },
+    "flowerLandGroups": {
+      "1": "Crônicas Selênicas: I",
+      "2": "Crônicas Selênicas: II",
+      "3": "Crônicas Selênicas: III"
+    }
+  }
+}
