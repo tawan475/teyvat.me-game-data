@@ -646,21 +646,39 @@ export interface NamesFile {
  * element-less `Traveler` irminsul exports before the Traveler resonates
  * with a Statue. Small, so apps import it synchronously.
  */
+/** A character model's height class, from the game's avatar body type. */
+export type BodyType = 'tall' | 'medium' | 'short';
+/** A character model's gender, from the game's avatar body type. */
+export type ModelGender = 'f' | 'm';
+/**
+ * What a character's kit does for a team (a list kept by hand,
+ * not from the game). Append-only: `healer` restores other party members' HP,
+ * `shielder` gives the party a shield, `mainDps` deals its damage on the field,
+ * `subDps` keeps dealing it (or applying its element) off the field, `support`
+ * strengthens the party, weakens or gathers opponents, or restores Energy.
+ */
+export declare const ROLE_TAGS: readonly ["healer", "shielder", "mainDps", "subDps", "support"];
+export type RoleTag = (typeof ROLE_TAGS)[number];
 export interface CatalogFile {
     columns: {
-        characters: ['rarity', 'element', 'weapon', 'region'];
+        characters: ['rarity', 'element', 'weapon', 'region', 'body', 'gender', 'roles'];
         weapons: ['rarity', 'type', 'id', 'maxLevel'];
     };
     /**
      * GOOD key -> [rarity, element ('' when it changes: Traveler, Manekin(a)),
      * weapon type, the region it is from (CityConfigData id 1-8; 0: none, as
-     * for the Traveler; absent in data before v7.1.30)].
+     * for the Traveler; absent in data before v7.1.30), the model's height
+     * class, the model's gender ('' for the Traveler, who is either) and the
+     * role tags (the last three absent in data before v7.2.9)].
      */
     characters: Record<string, [
         rarity: number,
         element: Element | '',
         weapon: WeaponType,
-        region?: number
+        region?: number,
+        body?: BodyType | '',
+        gender?: ModelGender | '',
+        roles?: RoleTag[]
     ]>;
     /**
      * GOOD key -> [rarity, weapon type, item id (newer weapons have higher ids

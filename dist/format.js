@@ -12,4 +12,11 @@
  * (goals, marks) refers to these keys and ids. Apps see the decoded objects
  * from `./index.ts`.
  */
-export {};
+/**
+ * What a character's kit does for a team (a list kept by hand,
+ * not from the game). Append-only: `healer` restores other party members' HP,
+ * `shielder` gives the party a shield, `mainDps` deals its damage on the field,
+ * `subDps` keeps dealing it (or applying its element) off the field, `support`
+ * strengthens the party, weakens or gathers opponents, or restores Energy.
+ */
+export const ROLE_TAGS = ['healer', 'shielder', 'mainDps', 'subDps', 'support'];

@@ -1,10 +1,11 @@
 /**
- * Rarity, element, weapon type and region per GOOD key (data/catalog.json, compiled
+ * Rarity, element, weapon type, region, body type, gender and role tags per GOOD key (data/catalog.json, compiled
  * from the planner tables by `pnpm build`). Imported statically (about 3 KB
  * gzipped) so an app can sort and colour a roster synchronously; a key the
  * data doesn't know (a character released after this data) gives undefined.
  */
-import type { Element, WeaponType } from './format.ts';
+import type { BodyType, Element, ModelGender, RoleTag, WeaponType } from './format.ts';
+export { ROLE_TAGS, type BodyType, type ModelGender, type RoleTag } from './format.ts';
 export interface CharacterInfo {
     rarity: number;
     /** null for characters that change element (the Traveler, Manekin and Manekina). */
@@ -16,6 +17,12 @@ export interface CharacterInfo {
      * 8 Snezhnaya), null for none (the Traveler, Manekin(a), Aloy, Skirk, Nicole).
      */
     region: number | null;
+    /** The model's height class; null where the data has none (data before v7.2.9). */
+    body: BodyType | null;
+    /** The model's gender; null for the Traveler (either) and in data before v7.2.9. */
+    gender: ModelGender | null;
+    /** What the kit does for a team (hand-kept; empty for none and in data before v7.2.9). */
+    roles: readonly RoleTag[];
 }
 export interface WeaponInfo {
     rarity: number;
