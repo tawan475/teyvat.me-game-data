@@ -29,3 +29,12 @@ export interface ImageCoverage {
  * host.
  */
 export declare function imageUrlOf(name: string | undefined, coverage: ImageCoverage | null, host?: string, giCdn?: string): string;
+/**
+ * URL prefix of the web map's files on gi-cdn (src/map.ts): tiles at
+ * `${MAP_HOST}<map id>/<rev>/tiles/<z>/<x>/<y>.webp`, each map's
+ * `${MAP_HOST}<map id>/<rev>/index.json` (the top-zoom tiles that exist, as
+ * `"c,r"`) and the floor pictures at `${MAP_HOST}floors/${FLOOR_REV}/<layer>.webp`.
+ */
+export declare const MAP_HOST = "https://gi-cdn.ley-courier.workers.dev/map/";
+/** The floor pictures' revision on gi-cdn (the tile geometry's `floorRev`; a test keeps them equal). */
+export declare const FLOOR_REV = "d1eb1fa2";

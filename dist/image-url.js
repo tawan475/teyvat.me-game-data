@@ -29,3 +29,12 @@ export function imageUrlOf(name, coverage, host = IMAGE_HOST, giCdn = GI_CDN_HOS
         return `${host}${name}.webp`;
     return coverage.hosted.has(name) ? `${giCdn}${name}.webp` : '';
 }
+/**
+ * URL prefix of the web map's files on gi-cdn (src/map.ts): tiles at
+ * `${MAP_HOST}<map id>/<rev>/tiles/<z>/<x>/<y>.webp`, each map's
+ * `${MAP_HOST}<map id>/<rev>/index.json` (the top-zoom tiles that exist, as
+ * `"c,r"`) and the floor pictures at `${MAP_HOST}floors/${FLOOR_REV}/<layer>.webp`.
+ */
+export const MAP_HOST = 'https://gi-cdn.ley-courier.workers.dev/map/';
+/** The floor pictures' revision on gi-cdn (the tile geometry's `floorRev`; a test keeps them equal). */
+export const FLOOR_REV = 'd1eb1fa2';
