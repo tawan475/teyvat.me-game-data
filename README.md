@@ -17,7 +17,7 @@ Pin a tag (pnpm, npm and yarn all read git dependencies):
 ```json
 {
   "dependencies": {
-    "@gdt/game-data": "github:tawan475/teyvat.me-game-data#v7.2.10-s1"
+    "@gdt/game-data": "github:tawan475/teyvat.me-game-data#v7.2.11"
   }
 }
 ```
