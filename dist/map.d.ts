@@ -7,6 +7,8 @@
  *
  *   const map = await loadMap()                 // data/map.json
  *   const shapes = await loadFloorShapes()      // data/map-floors.json, a separate chunk
+ *   const ranges = await loadFloorRanges()      // the same file: heights of floors without outlines
+ *   const at = await loadFloorAt()              // at(scene, x, y, z) → floor id, 0 = surface
  *   const text = await mapText('ja')            // data/text/map-<lang>.json, English fallback
  *
  * Point ids are scene × 100000 + point, the same ids as the collections'
@@ -112,6 +114,15 @@ export interface FloorShape {
         pts: [number, number][];
     }[];
 }
+/**
+ * A floor the game draws no outline for: the heights (game units, 1 decimal) the scene's own
+ * points on it stand at. Inside its group's box only (src/map-floor.ts).
+ */
+export interface FloorRange {
+    floor: number;
+    y0: number;
+    y1: number;
+}
 export interface MapText {
     maps: Record<string, string>;
     regions: Record<string, string>;
@@ -150,9 +161,13 @@ export interface MapFile {
         [S in MapSection]: Cell[][];
     };
 }
-/** data/map-floors.json: [floor, [[y0, y1, [[x, z], …]], …]] per floor with an outline. */
+/**
+ * data/map-floors.json: [floor, [[y0, y1, [[x, z], …]], …]] per floor with an outline; `ranges`
+ * (appended, from v7.2.x): [floor, y0, y1] per floor without one that has a height source.
+ */
 export interface MapFloorsFile {
     floors: [floor: number, polys: [y0: number, y1: number, pts: [number, number][]][]][];
+    ranges?: [floor: number, y0: number, y1: number][];
 }
 /** data/text/map-<lang>.json (another language leaves out what the game has no text for). */
 export type MapTextFile = {
@@ -160,10 +175,19 @@ export type MapTextFile = {
 };
 export declare function decodeMap(file: MapFile): MapData;
 export declare function decodeFloorShapes(file: MapFloorsFile): FloorShape[];
+export declare function decodeFloorRanges(file: MapFloorsFile): FloorRange[];
 /** The maps, points, regions, layer groups and floors (data/map.json). */
 export declare const loadMap: () => Promise<MapData>;
 /** The floors' outlines (data/map-floors.json), loaded apart from loadMap. */
 export declare const loadFloorShapes: () => Promise<FloorShape[]>;
+/** The height ranges of floors without an outline (data/map-floors.json's `ranges`). */
+export declare const loadFloorRanges: () => Promise<FloorRange[]>;
+/**
+ * `at(scene, x, y, z)`: the floor (MapLayerFloor id) a place is on, 0 = the surface: outlines
+ * first, then the ranges inside their group's box (src/map-floor.ts `floorAt`). Loads
+ * data/map.json and data/map-floors.json.
+ */
+export declare const loadFloorAt: () => Promise<(scene: number, x: number, y: number, z: number) => number>;
 /** A language's file over English's: its own text where it has some, English elsewhere. */
 export declare function mergeMapText(own: MapTextFile, en: MapTextFile | null): MapText;
 /** The map's text in a language (one of LANGUAGES; anything else reads English), English where it has none. */

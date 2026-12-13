@@ -7,6 +7,8 @@
  *
  *   const map = await loadMap()                 // data/map.json
  *   const shapes = await loadFloorShapes()      // data/map-floors.json, a separate chunk
+ *   const ranges = await loadFloorRanges()      // the same file: heights of floors without outlines
+ *   const at = await loadFloorAt()              // at(scene, x, y, z) → floor id, 0 = surface
  *   const text = await mapText('ja')            // data/text/map-<lang>.json, English fallback
  *
  * Point ids are scene × 100000 + point, the same ids as the collections'
@@ -14,6 +16,7 @@
  * (xOrigin − x) · ppu); screen right = −z, up = +x. Tiles and floor
  * pictures live under MAP_HOST (src/image-url.ts).
  */
+import { floorAt, floorIndex } from "./map-floor.js";
 // --- Files --------------------------------------------------------------------------------------
 /** Each section's columns, in file order (rows are arrays). Append-only. */
 export const MAP_COLUMNS = {
@@ -121,6 +124,9 @@ export function decodeFloorShapes(file) {
         polys: polys.map(([y0, y1, pts]) => ({ y0, y1, pts })),
     }));
 }
+export function decodeFloorRanges(file) {
+    return (file.ranges ?? []).map(([floor, y0, y1]) => ({ floor, y0, y1 }));
+}
 // --- Loaders ------------------------------------------------------------------------------------
 function once(load) {
     let promise;
@@ -134,10 +140,24 @@ export const loadMap = once(async () => {
     const file = (await import('../data/map.json')).default;
     return decodeMap(file);
 });
+const floorsFile = once(async () => (await import('../data/map-floors.json')).default);
 /** The floors' outlines (data/map-floors.json), loaded apart from loadMap. */
-export const loadFloorShapes = once(async () => {
-    const file = (await import('../data/map-floors.json')).default;
-    return decodeFloorShapes(file);
+export const loadFloorShapes = once(async () => decodeFloorShapes(await floorsFile()));
+/** The height ranges of floors without an outline (data/map-floors.json's `ranges`). */
+export const loadFloorRanges = once(async () => decodeFloorRanges(await floorsFile()));
+/**
+ * `at(scene, x, y, z)`: the floor (MapLayerFloor id) a place is on, 0 = the surface: outlines
+ * first, then the ranges inside their group's box (src/map-floor.ts `floorAt`). Loads
+ * data/map.json and data/map-floors.json.
+ */
+export const loadFloorAt = once(async () => {
+    const [map, shapes, ranges] = await Promise.all([
+        loadMap(),
+        loadFloorShapes(),
+        loadFloorRanges(),
+    ]);
+    const index = floorIndex(map, shapes, ranges);
+    return (scene, x, y, z) => floorAt(index, scene, x, y, z);
 });
 const textFiles = {
     en: () => import('../data/text/map-en.json'),
