@@ -35,7 +35,7 @@ export const MAP_COLUMNS = {
     ],
     points: ['id', 'scene', 'point', 'kind', 'x', 'y', 'z', 'area', 'floor', 'flags'],
     regions: ['id', 'group', 'sort', 'scenes', 'x', 'z', 'point'],
-    groups: ['id', 'scene', 'defaultFloor', 'area', 'x0', 'z0', 'x1', 'z1', 'floors'],
+    groups: ['id', 'scene', 'defaultFloor', 'area', 'x0', 'z0', 'x1', 'z1', 'floors', 'links'],
     floors: ['id', 'group', 'level', 'pictures'],
 };
 /** One section's rows as objects, by the file's own column names (unknown later columns kept). */
@@ -102,6 +102,7 @@ export function decodeMap(file) {
         x1: n(r.x1),
         z1: n(r.z1),
         floors: Array.isArray(r.floors) ? r.floors : [],
+        ...(Array.isArray(r.links) && r.links.length ? { links: r.links } : {}),
     }));
     const floors = rowsOf(file, 'floors').map((r) => {
         const floor = { id: n(r.id), group: n(r.group), level: n(r.level) };

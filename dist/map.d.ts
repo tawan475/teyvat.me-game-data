@@ -90,6 +90,11 @@ export interface LayerGroup {
     z1: number;
     /** Its floors, the highest level first. */
     floors: number[];
+    /**
+     * The groups the game shows together with this one (MapLayerGroup's linked
+     * groups, same scene; appended in v7.2.14). Absent when none.
+     */
+    links?: number[];
 }
 /** A floor picture `${MAP_HOST}floors/${FLOOR_REV}/${layer}.webp`, centred at x, z, w × h game units. */
 export interface FloorPicture {
@@ -146,7 +151,7 @@ export declare const MAP_COLUMNS: {
     readonly maps: readonly ["id", "scene", "rev", "tile", "maxZoom", "ppu", "xOrigin", "zOrigin", "width", "height", "hoyolab"];
     readonly points: readonly ["id", "scene", "point", "kind", "x", "y", "z", "area", "floor", "flags"];
     readonly regions: readonly ["id", "group", "sort", "scenes", "x", "z", "point"];
-    readonly groups: readonly ["id", "scene", "defaultFloor", "area", "x0", "z0", "x1", "z1", "floors"];
+    readonly groups: readonly ["id", "scene", "defaultFloor", "area", "x0", "z0", "x1", "z1", "floors", "links"];
     readonly floors: readonly ["id", "group", "level", "pictures"];
 };
 export type MapSection = keyof typeof MAP_COLUMNS;
