@@ -43,6 +43,7 @@
       [38,"avatar_talent",3,2074,"UI_DungeonPic_ZDCircle_03",1],
       [39,"weapon_promote",3,2106,"UI_DungeonPic_ZDCircle_02",1],
       [40,"reliquary",3,2075,"UI_DungeonPic_ZDCircle_01",1],
+      [41,"reliquary",3,2364,"UI_DungeonPic_ZDCircle_02",1],
       [1001,"dungeon_entry_type_obscurae",3,45,"UI_DungeonPic_Tower_Normal",1],
       [1002,"dungeon_entry_type_normal",3,1,"UI_DungeonPic_Kaeya",1],
       [1003,"dungeon_entry_type_normal",3,20,"UI_DungeonPic_Amber",1],
@@ -154,7 +155,8 @@
       [1109,"dungeon_entry_type_activity",3,1639,"UI_DungeonPic_SlimeCannonV2",0],
       [1110,"dungeon_entry_type_activity",3,1786,"",0],
       [1111,"dungeon_entry_type_trial",3,1919,"UI_DungeonPic_Dotorre_Moon",1],
-      [1112,"dungeon_entry_type_trial",3,2053,"UI_DungeonPic_Dr_Data",1]
+      [1112,"dungeon_entry_type_trial",3,2053,"UI_DungeonPic_Dr_Data",1],
+      [1113,"dungeon_entry_type_trial",3,2311,"UI_DungeonPic_MetatronBoss",1]
     ]
   }
 }

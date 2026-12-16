@@ -165,7 +165,9 @@
       "213700": "Steel and Sash",
       "214000": "Surging Resonance",
       "214300": "Spring's Bond, Winter's Oath",
+      "214700": "Anchored in Grace",
       "214800": "Frost-Cloaked Ambusher",
+      "214900": "Winter's Lament",
       "215000": "Snow Swan's Dance",
       "290100": "Nama Kostum",
       "290200": "Nama Kostum",
@@ -220,8 +222,8 @@
       "380002": "Super Awesome Magic Key",
       "380003": "A Touch of Frost in Scorching Summer!",
       "390001": "Unbreakable: Durandarte",
-      "390002": "Exaiphanes Blade",
-      "390003": "Exaiphanes Blade"
+      "390002": "Exaiphanes Blade: First Light",
+      "390003": "Exaiphanes Blade: Brilliance"
     },
     "weaponSkinGroups": {
       "1001": "Radiant Metamorphosis: Transcendence",
@@ -554,7 +556,10 @@
       "210300": "Valeriy: Rank",
       "210301": "Snezhnaya: Sayap Salju",
       "210302": "Achievement: Ketenangan",
-      "210303": "Catatan Perjalanan: Roh Suci"
+      "210303": "Catatan Perjalanan: Roh Suci",
+      "210304": "Anastasya: Miracle",
+      "210305": "Danica: Haven",
+      "210306": "Catatan Perjalanan: Hadiah yang Berkesan"
     }
   }
 }

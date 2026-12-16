@@ -427,6 +427,7 @@
     "26310501": "Leão Alado Quimérico",
     "26310701": "Crocodilo Quimérico",
     "26310801": "Escorpião Quimérico",
+    "26311001": "Caramujo Quimérico",
     "28010101": "Caranguejo-Dourado",
     "28010102": "Caranguejo-do-Sol",
     "28010103": "Caranguejo do Mar",
@@ -665,7 +666,8 @@
     "29091101": "Lorde do Fogo Original Erodido",
     "29122000": "O Jogo Perante o Portão",
     "29130201": "Dottore",
-    "29150101": "Dottore"
+    "29150101": "Dottore",
+    "29170101": "Matriz de Algoritmos Eternamente Transcendentes"
   },
   "special": {
     "123": ["Brilho Remanescente da Criação"],
@@ -1094,6 +1096,7 @@
     "26310501": ["Leão Alado Quimérico"],
     "26310701": ["Crocodilo Quimérico"],
     "26310801": ["Escorpião Quimérico"],
+    "26311001": ["Estela do Gelo e Chamas"],
     "29010101": ["Stormterror","Stormterror Dvalin"],
     "29020101": ["Boreas","Andrius"],
     "29030101": ["Childe"],
@@ -1106,7 +1109,8 @@
     "29091001": ["A Quarta dos Mensageiros dos Fatui"],
     "29091101": ["O Dragão Caído Moldado"],
     "29130201": ["Dottore"],
-    "29150101": ["Dottore"]
+    "29150101": ["Dottore"],
+    "29170101": ["Árbitro dos Princípios Celestiais","Exilado de Paralogismo"]
   },
   "legends": {
     "81364": ["Ninianne do Lago","Espírito do Lago da Fenda Selada",""],

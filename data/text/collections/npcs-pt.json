@@ -113,7 +113,7 @@
       "126": ["Zibai","Primavera Efêmera do Cavalo Branco"],
       "127": ["Illuga","Coração em Chamas do Pesadelo"],
       "128": ["Varka","Cavaleiro de Boreas"],
-      "129": ["Lohen",""],
+      "129": ["Lohen","Ponta de Flecha Afiada"],
       "130": ["Linnea",""],
       "131": ["Nicole","Clamor Interior"],
       "132": ["Prune","Sonhos Infantis Queridos"],
@@ -168,7 +168,11 @@
       "1049": ["Danica",""],
       "1050": ["Vesna",""],
       "1051": ["Rhinedottir",""],
-      "1052": ["Naberius",""]
+      "1052": ["Naberius",""],
+      "1053": ["Asmoday",""],
+      "1054": ["Sebas",""],
+      "1055": ["Edwin Eastinghouse",""],
+      "1056": ["Maillardet",""]
     }
   }
 }

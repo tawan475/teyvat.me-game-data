@@ -427,6 +427,7 @@
     "26310501": "Leone alato chimerico",
     "26310701": "Ungudrillo chimerico",
     "26310801": "Codascorpione chimerico",
+    "26311001": "Tessiguscio chimerico",
     "28010101": "Granchio dorato",
     "28010102": "Granchio del sole",
     "28010103": "Granchio oceanico",
@@ -665,7 +666,8 @@
     "29091101": "Signore della Fiamma primordiale erosa",
     "29122000": "La partita dinanzi alla porta",
     "29130201": "Il Luminare",
-    "29150101": "Dottore"
+    "29150101": "Dottore",
+    "29170101": "Matrice dell'Eternità Trascendentale Algoritmica"
   },
   "special": {
     "123": ["Ultimo bagliore della creazione"],
@@ -997,7 +999,7 @@
     "25511001": ["Audacia incoronata dai Saurici"],
     "25511101": ["Audacia incoronata dai Saurici"],
     "25511201": ["Audacia incoronata dai Saurici"],
-    "25520101": ["Sacerdotessa isolata"],
+    "25520101": ["Sacerdotessa eremita"],
     "26010101": ["Pianta mimetica opportunista"],
     "26010201": ["Pianta mimetica opportunista"],
     "26010301": ["Pianta mimetica opportunista"],
@@ -1094,6 +1096,7 @@
     "26310501": ["Leone alato chimerico"],
     "26310701": ["Ungudrillo chimerico"],
     "26310801": ["Codascorpione chimerico"],
+    "26311001": ["Stella di gelo e fiamma"],
     "29010101": ["Terrore alato","Terrore alato Dvalin"],
     "29020101": ["Boreas","Andrius"],
     "29030101": ["Principe"],
@@ -1106,7 +1109,8 @@
     "29091001": ["La quarta dei Messaggeri dei Fatui"],
     "29091101": ["Il drago annientato plasmato"],
     "29130201": ["Dottore"],
-    "29150101": ["Dottore"]
+    "29150101": ["Dottore"],
+    "29170101": ["Giudice dei Princìpi celesti","Reietta del Paralogismo"]
   },
   "legends": {
     "81364": ["Ninianne del Lago","Spirito lacustre soppressore della Faglia",""],

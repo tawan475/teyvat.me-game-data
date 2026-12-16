@@ -165,7 +165,9 @@
       "213700": "Acero y condecoraciones",
       "214000": "Resonancia del oleaje",
       "214300": "Lazo primaveral, pacto invernal",
+      "214700": "Sirvienta del ancla",
       "214800": "Emboscador escarchado",
+      "214900": "Lamento del gélido invierno",
       "215000": "Danza del cisne níveo",
       "290100": "Modelo predeterminado",
       "290200": "Modelo predeterminado",
@@ -220,8 +222,8 @@
       "380002": "Llave Mágica Superpoderosa",
       "380003": "¡Escarcha para un Verano Ardiente!",
       "390001": "Durandal, la Indestructible",
-      "390002": "Hoja de Exáifanes",
-      "390003": "Hoja de Exáifanes"
+      "390002": "Hoja de Exáifanes: Luz Primigenia",
+      "390003": "Hoja de Exáifanes: Fulgor Desbordante"
     },
     "weaponSkinGroups": {
       "1001": "Ilusión resplandeciente: Trascendencia",
@@ -554,7 +556,10 @@
       "210300": "Valeri - Rango militar",
       "210301": "Snezhnaya - Ala de nieve",
       "210302": "Logro - Serenidad",
-      "210303": "PB - Espíritu sagrado"
+      "210303": "PB - Espíritu sagrado",
+      "210304": "Anastasia - Milagro",
+      "210305": "Dánica - Refugio",
+      "210306": "PB - Obsequios legados"
     }
   }
 }

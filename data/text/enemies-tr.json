@@ -276,7 +276,7 @@
     "25131201": "Volkodlak Ezici",
     "25131401": "Volkodlak Akıncı",
     "25131601": "Volkodlak Keskin Nişancı",
-    "25132601": "Leomastif Muhafızı",
+    "25132601": "Leomastif Muhafız",
     "25132701": "Uzun Kulaklı Dövüşçü",
     "25132801": "Kanal İrtibatı",
     "25133601": "Dişli Fanatik",
@@ -427,6 +427,7 @@
     "26310501": "Kimerik Kanatlı Aslan",
     "26310701": "Kimerik Timsahtoynak",
     "26310801": "Kimerik Akrepkuyruk",
+    "26311001": "Kimerik Kabukören",
     "28010101": "Altın Yengeç",
     "28010102": "Güneş Yengeci",
     "28010103": "Okyanus Yengeci",
@@ -665,7 +666,8 @@
     "29091101": "Aşınmış Kadim Ateşin Efendisi",
     "29122000": "Kapıdaki Oyun",
     "29130201": "Doktor",
-    "29150101": "Il Dottore"
+    "29150101": "Il Dottore",
+    "29170101": "Sınırları Aşan Ebedi Algoritmalar Matrisi"
   },
   "special": {
     "123": ["Oluşumun Işıltısı"],
@@ -943,7 +945,7 @@
     "25131201": ["Ezici"],
     "25131401": ["Akıncı"],
     "25131601": ["Keskin Nişancı"],
-    "25132601": ["Leomastif Muhafızı"],
+    "25132601": ["Leomastif Muhafız"],
     "25132701": ["Uzun Kulaklı Dövüşçü"],
     "25132801": ["Kanal İrtibatı"],
     "25133601": ["Dişli Fanatik"],
@@ -1094,6 +1096,7 @@
     "26310501": ["Kimerik Kanatlı Aslan"],
     "26310701": ["Kimerik Timsahtoynak"],
     "26310801": ["Kimerik Akrepkuyruk"],
+    "26311001": ["Buz ve Ateş Yıldızı"],
     "29010101": ["Fırtına Dehşeti","Fırtına Dehşeti Dvalin"],
     "29020101": ["Poyraz","Andrius"],
     "29030101": ["Asilzade"],
@@ -1106,7 +1109,8 @@
     "29091001": ["Fatui Habercilerinin Dördüncüsü"],
     "29091101": ["Ölmüş Ejderhanın Kalıbı"],
     "29130201": ["Il Dottore"],
-    "29150101": ["Il Dottore"]
+    "29150101": ["Il Dottore"],
+    "29170101": ["Semavi İlkelerin Yargıcı","Yanılgının Sürgünü"]
   },
   "legends": {
     "81364": ["Gölün Hanımı Ninianne","Hiçlik Bozan Göl Ruhu",""],
@@ -1155,7 +1159,7 @@
     "22132001": ["Sigurd","Avcıyı Avlamaya Yemin Eden","Kadim zamanlarda karanlık felakete karşı koyan cesur bir savaşçı. Hayatının kıvılcımı söndükten sonra bile yılmaz iradesi yok olmadı. Vahşi Avın avcıları olmaya yemin edenler, bugün bile onun bitmek bilmeyen savaşını sürdürüyorlar. Karanlık hiçliğin aşındırıcı gücü iliklerine kadar işledi, yolunu kaybetmesine neden oldu; ancak yuvasını ve vatanını koruma arzusu bir gün mutlaka yeniden alevlenecek, onu uyandıracak ve sonsuz, acı dolu bir savaşa devam etmesini sağlayacak."],
     "23079402": ["Raskolnikov","Poruçik","Devasa Kuuvahki Deneysel Tasarım Bürosunda görevli Poruçik Raskolnikov, görevini makinadaki bir dişli gibi kusursuz yerine getirir, her emri sorgusuz sualsiz uygular, görevini sessizce ve titizlikle yapar."],
     "24090701": ["\"Mushteshir\"","Yıldızlara Bakan Öncü","Ay yüzeyinde kalan ilk \"Öncünün Gizli Kaynak Ağ Gözetim Matrisi\". Ejderha araştırmacısı Maagees-Geti tarafından yapılmış bir prototip olduğu söylenir. Başlangıçta ay araştırmalarına yardımcı olacak bir iş birliği mekanizması olarak yaratılmıştı. Ancak zaman geçtikçe ona ilk tasarlandığı amacın çok ötesinde güç ve sorumluluklar emanet edildi. Onu yapan kişi \"Mushteshir\" adını çoktan unuttu. Yine de makina hâlâ bu isme bağlı olan görevi hatırlıyor: Bir rehber, bir öncü ve henüz ulaşılmamış yıldızları gözetleyen ebedi bir nöbetçi olmak."],
-    "25133101": ["Kavgacı Canavar Sürüsü","Acımasız Kristal Yağmacısı","Üç Volkodlaktan oluşan ufak bir çete. Bütün günlerini Novokitezhgrad'da gezinerek geçirir, topraktan yeni çıkarılan Kresnik Kristallerini çalıp karaborsada satmak için maden bölgelerinde sinsi sinsi fırsat kollarlar. Ellerine fırsat geçtiğinde gezginlerin yolunu kesip, ayakbastı parası niyetine haraç koparmaktan da geri durmazlar. Şehrin hükümdarı Grandük Alvis'in ölümünden bu yana Novokitezhgrad henüz eski düzenine tam olarak kavuşabilmiş değil. Hal böyle olunca, bu tarz fırsatçılar için yollarını bulabilecekleri bundan daha iyi bir yer düşünülemez."],
+    "25133101": ["Kavgacı Canavar Takımı","Acımasız Kristal Yağmacısı","Üç Volkodlaktan oluşan ufak bir çete. Bütün günlerini Novokitezhgrad'da gezinerek geçirir, topraktan yeni çıkarılan Kresnik Kristallerini çalıp karaborsada satmak için maden bölgelerinde sinsi sinsi fırsat kollarlar. Ellerine fırsat geçtiğinde gezginlerin yolunu kesip, ayakbastı parası niyetine haraç koparmaktan da geri durmazlar. Şehrin hükümdarı Grandük Alvis'in ölümünden bu yana Novokitezhgrad henüz eski düzenine tam olarak kavuşabilmiş değil. Hal böyle olunca, bu tarz fırsatçılar için yollarını bulabilecekleri bundan daha iyi bir yer düşünülemez."],
     "25133801": ["Furiosa","Artık Olmayanın Muhafızı","Bir zamanlar ölümden dönen bir Volkodlak okçusu. Simya ile değişim geçirdikten sonra bedeninin kuvveti canlı varlıkların sınırlarını aştı ve ağaçlar üzerinde belirli bir hüküm elde etti. Eski bedenini geride bırakıp zamanın ötesinde, Sonsuzluğa daha yakın bir yaşam formuna tamamen dönüşmesi gerekiyordu. Fakat son anda bu yoldan döndü ve bu yüzden ağaçlar sanki bir parazit gibi vücudunu sarmış halde kaldı."],
     "25137101": ["Ulu Afet Ağacı","Felaketin Tükettiği Kadim İrade","Afet Kristalinin esiri olmuş kadim bir Leshi. Uzun zaman önce yıkıcı bir kristal felaketinden sağ çıkmayı başarsa da bedeninden fışkıran kristaller aynı kapkara aşınmaya yenik düştü. Tüm bunlara rağmen, zamanın başlangıcından beri üstlendiği o kadim görevini bir an olsun unutmadı."],
     "25139001": ["Churin","Heykeltıraş Çırağı, Dövüş Ustası","Usta bir Volkodlak heykeltıraşı olan Bragin'in yanında gayretli bir şekilde Saf Buz oymacılığı eğitimi alan bir Domovoy. Ancak Bragin'in tekniğinde hız, her şeyden daha önemliydi ve eserlerin mümkün olan en kısa sürede tamamlanmasına öncelik veriliyordu. Eğitimde çoğunlukla fiziksel kondisyon ve tekniğe odaklanıyordu. Doğal olarak, Churin'in çırak olarak geçirdiği zorlu çalışma günleri herhangi bir sanatsal duyarlılık geliştirmesine pek yardımcı olmadı. Fakat çok geçmeden tüm çıraklar arasındaki en iyi savaşçı haline geldiğini fark etti..."],

@@ -427,6 +427,7 @@
     "26310501": "León Quimérico Alado",
     "26310701": "Cocodrilo Quimérico Ungulado",
     "26310801": "Ave Quimérica Escórpida",
+    "26311001": "Equinodermo Quimérico Marino",
     "28010101": "Cangrejo dorado",
     "28010102": "Cangrejo solar",
     "28010103": "Cangrejo oceánico",
@@ -665,7 +666,8 @@
     "29091101": "Señor del Fuego Primigenio Corroído",
     "29122000": "Ajedrez Guardapuertas",
     "29130201": "El Doctor",
-    "29150101": "Dottore"
+    "29150101": "Dottore",
+    "29170101": "Matriz de Eternidad Trascendental Algorítmica"
   },
   "special": {
     "123": ["Resplandor de la luz de la creación"],
@@ -1094,6 +1096,7 @@
     "26310501": ["León Quimérico Alado"],
     "26310701": ["Cocodrilo Quimérico Ungulado"],
     "26310801": ["Ave Quimérica Escórpida"],
+    "26311001": ["Estrella de la escarcha y las llamas"],
     "29010101": ["Stormterror","Stormterror - Dvalin"],
     "29020101": ["Boreas","Andrius"],
     "29030101": ["Nobile"],
@@ -1106,7 +1109,8 @@
     "29091001": ["La cuarta de Los Once de los Fatui"],
     "29091101": ["Dragón muerto modelado"],
     "29130201": ["Dottore"],
-    "29150101": ["Dottore"]
+    "29150101": ["Dottore"],
+    "29170101": ["Arbitradora del Orden Celestial","Exiliada del Paralogismo"]
   },
   "legends": {
     "81364": ["Ninianne, dama del lago","Ánima lacustre oprimefisuras",""],

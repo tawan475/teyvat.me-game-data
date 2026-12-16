@@ -165,7 +165,9 @@
       "213700": "Aço e Faixa",
       "214000": "Eco das Águas Ancestrais",
       "214300": "Pacto de Haru e Inverno",
+      "214700": "Arauto da Âncora",
       "214800": "Emboscador Oculto pela Geada",
+      "214900": "Lamento Invernal",
       "215000": "Balé do Cisne da Neve",
       "290100": "Vestuário padrão",
       "290200": "Vestuário padrão",
@@ -220,8 +222,8 @@
       "380002": "\"Super Chave Mágica\"",
       "380003": "Um Toque Gelado no Verão Quente!",
       "390001": "Indestrutível: Durandarte",
-      "390002": "Sabre da Ponta Estelar",
-      "390003": "Sabre da Ponta Estelar"
+      "390002": "Sabre da Ponta Estelar: Primeira Luz",
+      "390003": "Sabre da Ponta Estelar: Esplendor"
     },
     "weaponSkinGroups": {
       "1001": "Metamorfose Radiante: Transcendência",
@@ -554,7 +556,10 @@
       "210300": "Valeriy: Patente",
       "210301": "Snezhnaya: Asas Nevadas",
       "210302": "Conquista: Serenidade",
-      "210303": "Passe de Batalha: Espírito Sagrado"
+      "210303": "Passe de Batalha: Crônicas do Espírito Sagrado",
+      "210304": "Anastasya: Milagre",
+      "210305": "Danica: Refúgio",
+      "210306": "Passe de Batalha: Presente Duradouro"
     }
   }
 }

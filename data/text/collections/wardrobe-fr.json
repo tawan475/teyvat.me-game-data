@@ -165,7 +165,9 @@
       "213700": "Acier et écharpe",
       "214000": "Résonance déferlante",
       "214300": "Lien du printemps, serment de l'hiver",
+      "214700": "Ancrée dans la grâce",
       "214800": "Embusqueur sous le givre",
+      "214900": "Lamentation de l'hiver",
       "215000": "Danse du cygne des neiges",
       "290100": "Skin par défaut",
       "290200": "Skin par défaut",
@@ -220,8 +222,8 @@
       "380002": "Super clé magique géniale",
       "380003": "Soupçon de fraîcheur en été caniculaire !",
       "390001": "Invaincu : Durandal",
-      "390002": "Lame exaphane",
-      "390003": "Lame exaphane"
+      "390002": "Lame exaphane : Première lueur",
+      "390003": "Lame exaphane : Brillance"
     },
     "weaponSkinGroups": {
       "1001": "Métamorphose radieuse : Transcendance",
@@ -554,7 +556,10 @@
       "210300": "Valeriy - Grade",
       "210301": "Snezhnaya - Ailes de neige",
       "210302": "Succès - Sérénité",
-      "210303": "PB - Esprit sacré"
+      "210303": "PB - Esprit sacré",
+      "210304": "Anastasya - Miracle",
+      "210305": "Danica - Refuge",
+      "210306": "PB - Héritage"
     }
   }
 }

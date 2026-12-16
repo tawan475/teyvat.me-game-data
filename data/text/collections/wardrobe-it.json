@@ -165,7 +165,9 @@
       "213700": "Acciaio e fusciacca",
       "214000": "Risonanza impetuosa",
       "214300": "Legame di primavera, giuramento d'inverno",
+      "214700": "Ancora della grazia",
       "214800": "Cacciatore dal manto di neve",
+      "214900": "Lamento invernale",
       "215000": "Balletto del cigno delle nevi",
       "290100": "Completo predefinito",
       "290200": "Completo predefinito",
@@ -220,8 +222,8 @@
       "380002": "Chiave fantasmagorica",
       "380003": "Gelo estivo!",
       "390001": "Indistruttibile: Durandarte",
-      "390002": "Lama exaiphanes",
-      "390003": "Lama exaiphanes"
+      "390002": "Lama exaiphanes: Aurora",
+      "390003": "Lama exaiphanes: Bagliore"
     },
     "weaponSkinGroups": {
       "1001": "Metamorfosi splendente: Trascendenza",
@@ -554,7 +556,10 @@
       "210300": "Valeriy: Grado",
       "210301": "Snezhnaya: Ala di neve",
       "210302": "Obiettivo: Quiete",
-      "210303": "Appunti di viaggio: Sacro Spirito"
+      "210303": "Appunti di viaggio: Sacro Spirito",
+      "210304": "Anastasya: Miracolo",
+      "210305": "Danica: Rifugio",
+      "210306": "Appunti di viaggio: Eredità munifica"
     }
   }
 }

@@ -113,7 +113,7 @@
       "126": ["Zibai","Ngựa Phi Suối Chảy"],
       "127": ["Illuga","Đốm Lửa Đêm Ác Mộng"],
       "128": ["Varka","Kỵ Sĩ Bắc Phong"],
-      "129": ["Lohen",""],
+      "129": ["Lohen","Mũi Nhọn Sắc Bén"],
       "130": ["Linnea",""],
       "131": ["Nicole","Huyên Náo Trong Tim"],
       "132": ["Prune","Giấc Mơ Trẻ Thơ"],
@@ -168,7 +168,11 @@
       "1049": ["Danica",""],
       "1050": ["Vesna",""],
       "1051": ["Rhinedottir",""],
-      "1052": ["Naberius",""]
+      "1052": ["Naberius",""],
+      "1053": ["Asmoday",""],
+      "1054": ["Sebas",""],
+      "1055": ["Edwin Eastinghouse",""],
+      "1056": ["Maillardet",""]
     }
   }
 }

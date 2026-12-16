@@ -113,7 +113,7 @@
       "126": ["Zibai","La Yegua del Manantial Escondido"],
       "127": ["Illuga","El Corazón Ardiente de la Pesadilla"],
       "128": ["Varka","El Caballero de Boreas"],
-      "129": ["Lohen",""],
+      "129": ["Lohen","El Lancero Punzante"],
       "130": ["Linnéa",""],
       "131": ["Nicole","La Taciturna Clamorosa"],
       "132": ["Prune","La Niña Soñadora"],
@@ -168,7 +168,11 @@
       "1049": ["Dánica",""],
       "1050": ["Vesna",""],
       "1051": ["Rhinedottir",""],
-      "1052": ["Naberius",""]
+      "1052": ["Naberius",""],
+      "1053": ["Asmoday",""],
+      "1054": ["Sebas",""],
+      "1055": ["Edwin Eastinghouse",""],
+      "1056": ["Maillardet",""]
     }
   }
 }

@@ -165,7 +165,9 @@
       "213700": "Çelik ve Kuşak",
       "214000": "Dalgalı Rezonans",
       "214300": "Baharın Bağı, Kışın Yemini",
+      "214700": "Zarafete Atılan Çapa",
       "214800": "Karda Gizlenen Pusucu",
+      "214900": "Kışın Ağıdı",
       "215000": "Kar Kuğusunun Dansı",
       "290100": "Varsayılan Giysi",
       "290200": "Varsayılan Giysi",
@@ -220,8 +222,8 @@
       "380002": "Süper Müthiş Büyülü Anahtar",
       "380003": "Kavurucu Yaza Bir Buzul Dokunuşu!",
       "390001": "Sarsılmaz: Durandarte",
-      "390002": "Exaiphanes Kılıcı",
-      "390003": "Exaiphanes Kılıcı"
+      "390002": "Exaiphanes Kılıcı: İlk Işık",
+      "390003": "Exaiphanes Kılıcı: Parlaklık"
     },
     "weaponSkinGroups": {
       "1001": "Işıltılı Dönüşüm: Aşkınlık",
@@ -554,7 +556,10 @@
       "210300": "Valeriy: Rütbe",
       "210301": "Snezhnaya: Kar Kanatları",
       "210302": "Başarım: Dinginlik",
-      "210303": "Gezi Notları: Kutsal Ruh"
+      "210303": "Gezi Notları: Kutsal Ruh",
+      "210304": "Anastasya: Mucize",
+      "210305": "Danica: Sığınak",
+      "210306": "Gezi Notları: Miras Kalan Ödül"
     }
   }
 }

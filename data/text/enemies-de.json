@@ -427,6 +427,7 @@
     "26310501": "Chimärischer Flügellöwe",
     "26310701": "Chimärischer Krokofuß",
     "26310801": "Chimärischer Skorpion",
+    "26311001": "Chimärische Seesternbestie",
     "28010101": "Goldkrebs",
     "28010102": "Sonnenkrebs",
     "28010103": "Seekrebs",
@@ -665,7 +666,8 @@
     "29091101": "Herr des erodierten Urfeuers",
     "29122000": "Spiel vor dem Tor",
     "29130201": "Il Dottore",
-    "29150101": "Il Dottore"
+    "29150101": "Il Dottore",
+    "29170101": "Matrix Ewig Transzendenter Algorithmen"
   },
   "special": {
     "123": ["Nachglühen des Schöpferslichts"],
@@ -1094,6 +1096,7 @@
     "26310501": ["Chimärischer Flügellöwe"],
     "26310701": ["Chimärischer Krokofuß"],
     "26310801": ["Chimärischer Skorpion"],
+    "26311001": ["Stern von Frost und Flammen"],
     "29010101": ["Sturmschrecken","Sturmschrecken – Dvalin"],
     "29020101": ["Boreas","Andrius"],
     "29030101": ["„Der Graf“"],
@@ -1106,7 +1109,8 @@
     "29091001": ["Die Vierte unter den Elf der Fatui"],
     "29091101": ["Umgestalteter untergegangener Drache"],
     "29130201": ["Il Dottore"],
-    "29150101": ["Il Dottore"]
+    "29150101": ["Il Dottore"],
+    "29170101": ["„Richter der himmlischen Ordnung“","„Der ungerechterweise Entlassene“"]
   },
   "legends": {
     "81364": ["Ninianne des Sees","Riss-unterdrückender Seegeist",""],

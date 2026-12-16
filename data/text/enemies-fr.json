@@ -203,7 +203,7 @@
     "23073101": "Opritchniki Fatui : Grenadier",
     "23074101": "Opritchniki Fatui : Avant-garde",
     "23076101": "Opritchniki Fatui : Médecin",
-    "23078101": "Opritchniki Fatui : Bombardier",
+    "23078101": "Opritchniki Fatui : Grenadier",
     "23079101": "Opritchniki Fatui : Troupier lame-de-feu",
     "23079201": "Opritchniki Fatui : Canonnier grêleur",
     "23079301": "Opritchniki Fatui : Gvardiya foudroyante",
@@ -280,7 +280,7 @@
     "25132701": "Frappeur à longues oreilles",
     "25132801": "Contact du canal",
     "25133601": "Forcené à crocs",
-    "25133701": "Traqueur d'hurleloup",
+    "25133701": "Traqueuse d'hurleloup",
     "25134601": "Ancravague",
     "25135001": "Glaciomancière",
     "25135101": "Gardien glacial",
@@ -427,6 +427,7 @@
     "26310501": "Lion ailé chimérique",
     "26310701": "Croco saboté chimérique",
     "26310801": "Skorp chimérique",
+    "26311001": "Tourne-carapace chimérique",
     "28010101": "Crabe doré",
     "28010102": "Crabe du soleil",
     "28010103": "Crabe des océans",
@@ -665,7 +666,8 @@
     "29091101": "Érodé seigneur du feu primordial",
     "29122000": "Jeu d'échecs devant la porte",
     "29130201": "Dottore",
-    "29150101": "Dottore"
+    "29150101": "Dottore",
+    "29170101": "Matrice Éternelle Transcendante Algorithmique"
   },
   "special": {
     "123": ["Rémanence de la création"],
@@ -871,7 +873,7 @@
     "23073101": ["Troupier de soutien"],
     "23074101": ["Médecin"],
     "23076101": ["Grenadier"],
-    "23078101": ["Bombardier"],
+    "23078101": ["Grenadier"],
     "23079201": ["Canonnier grêleur"],
     "23079301": ["Gvardiya foudroyante"],
     "23080101": ["Assaut rapproché"],
@@ -947,7 +949,7 @@
     "25132701": ["Frappeur à longues oreilles"],
     "25132801": ["Contact du canal"],
     "25133601": ["Forcené à crocs"],
-    "25133701": ["Traqueur d'hurleloup"],
+    "25133701": ["Traqueuse d'hurleloup"],
     "25134601": ["Cupidité au cœur de la tempête"],
     "25135001": ["Glaciomancière"],
     "25135101": ["Gardien glacial"],
@@ -1094,6 +1096,7 @@
     "26310501": ["Lion ailé chimérique"],
     "26310701": ["Croco saboté chimérique"],
     "26310801": ["Skorp chimérique"],
+    "26311001": ["Étoile de givre et de flamme"],
     "29010101": ["Stormterror","Stormterror - Dvalin"],
     "29020101": ["Borée","Andros"],
     "29030101": ["Tartaglia"],
@@ -1106,7 +1109,8 @@
     "29091001": ["4e Exécutrice des Fatui"],
     "29091101": ["Dragon mort modélisé"],
     "29130201": ["Dottore"],
-    "29150101": ["Dottore"]
+    "29150101": ["Dottore"],
+    "29170101": ["Arbitre de l'ordre divin","Paria du paralogisme"]
   },
   "legends": {
     "81364": ["Ninianne du lac","Esprit lacustre contrôlant la faille",""],

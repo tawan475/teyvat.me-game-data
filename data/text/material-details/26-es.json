@@ -15,6 +15,7 @@
     "ApsatsMountainHuntAmplifier": ["Plano de accesorio de arma de fuego","Plano de accesorio de arma de fuego. Se puede usar para fabricar el accesorio registrado en este plano consumiendo materiales desde el campo de visión del Ojo de las Grayas.",["Explora la Cumbre Alada para desbloquearlo"]],
     "ArkhiumInhibitorCondenserComponent": ["Objeto de misión","Un componente de condensación que originalmente estaba instalado en un inhibidor de árjium. Según Raimundo, si se instalan todos tal vez se pueda reiniciar el inhibidor."],
     "Awakening": ["","Una cubierta de Invocación de los Sabios. La imagen de la carta exhibe un efecto visual único, mientras que su marco brilla con un lustre cristalino, lo que la convierte en una pieza de colección muy valiosa."],
+    "BerryCrumbleRoll": ["Comida","Un dulce repleto de una mezcla de bayas. Se incorpora mantequilla a la masa, que se estira, se dobla y se amasa una y otra vez hasta quedar casi translúcida, y luego se rellena con bayas trituradas para ser horneada. Inspirado en el tradicional rollito de frutas de Mondstadt, pero elaborado con ingredientes típicos de Snezhnaya, este postre le da un giro fascinante a un clásico de siempre.",["Cocinar"]],
     "BlanketOfStars": ["Plano de decoración","Plano detallado para fabricar “Estrellas en el agua”.\nTras usarlo, entra en el menú de fabricación para verlo."],
     "BoxLunchFromTighnari": ["Objeto de misión","Comida de emergencia que Tignari preparó para Haypasia. Paimon le echó un ojo a escondidas y vio que dentro había algunos manjares tradicionales de Sumeru. Tienen una pinta deliciosa."],
     "BoxOfSpecialPotions": ["Objeto de misión","Una caja que conseguiste de Bahador y que contiene una serie de pociones especiales. Según él, te podrían resultar muy útiles para explorar cierto dominio..."],
@@ -28,6 +29,7 @@
     "ConsecratedHornedCrocodile": ["","Una cubierta de Invocación de los Sabios. La imagen de la carta exhibe un efecto visual único, mientras que su marco brilla con un lustre cristalino, lo que la convierte en una pieza de colección muy valiosa."],
     "CoralBranchOfADistantSea": ["Material de ascensión de arma","Material de ascensión de arma.\nDe las islas de Inazuma, la Isla Watatsumi es la más lejana a la Isla Narukami, y su nombre significa “dios de los océanos”. Según cuenta la leyenda, cuando la gran serpiente se adentró por primera vez en el abismo de la noche, su cuerpo se cubrió de ramas de coral multicolores, emanando una luz fluorescente."],
     "CosmosWithin": ["Plano de decoración","Plano detallado para fabricar “Giro cósmico”.\nTras usarlo, entra en el menú de fabricación para verlo."],
+    "CourtLongTableQuietudeOfTheLongNight": ["Plano de decoración","Plano detallado para fabricar una Mesa larga palaciega: Sosiego de la larga noche.\nTras usarlo, entra en el menú de fabricación para verlo."],
     "CourtOfJusticesLeisure": ["Plano de decoración","Plano detallado para fabricar una Residencia de la corte de la justicia.\nTras usarlo, entra en el menú de fabricación para verlo."],
     "CricketPurple": ["Objeto de misión","Un grillo raro con siete capas rojas y púrpuras diferentes a sus alas."],
     "CrimsonFlow": ["Plano de decoración","Plano detallado para fabricar “Flujo carmesí”.\nTras usarlo, entra en el menú de fabricación para verlo."],
@@ -205,6 +207,7 @@
     "TatteredPaper": ["Objeto de misión","Una nota de papel muy arrugada con una caligrafía caótica y prácticamente ilegible."],
     "TavernBookcaseEssentialKnowledge": ["Plano de decoración","Plano detallado para fabricar una Estantería de taberna: Conocimientos básicos.\nTras usarlo, entra en el menú de fabricación para verlo."],
     "TeaHarvestsSunDriedFragrance": ["Plano de decoración","Plano detallado para fabricar “Cosecha de té con aroma solar”.\nTras usarlo, entra en el menú de fabricación para verlo."],
+    "TeaPartyPreludeLuckyLatte": ["Comida","Un café con leche intenso y aromático que vale la pena probar. El café, finamente molido, se extrae hasta obtener una infusión concentrada que luego se combina poco a poco con leche caliente batida hasta formar una espuma densa y sedosa. Suave y delicado, con un equilibrio perfecto entre el café y la leche, es ideal para una apacible hora del té.",["Cocinar"]],
     "TeardropCrystal": ["Objeto de misión","Una curiosa lágrima olvidada en la arena que atrajo a hordas de monstruos para competir por ella. Qué desastre."],
     "Tenshukaku": ["","Una cubierta de Invocación de los Sabios. La imagen de la carta exhibe un efecto visual único, mientras que su marco brilla con un lustre cristalino, lo que la convierte en una pieza de colección muy valiosa."],
     "TepalsTatteredNotes": ["Objeto de misión","Unos apuntes dañados e incompletos que documentan las fijaciones y los sueños de Tepal."],
@@ -239,6 +242,6 @@
     "YaeMiko": ["","Una cubierta de Invocación de los Sabios. La imagen de la carta exhibe un efecto visual único, mientras que su marco brilla con un lustre cristalino, lo que la convierte en una pieza de colección muy valiosa."],
     "YaoyaosStellaFortuna": ["Activación de constelación","Material de activación de constelación de Yaoyao.",["Gachapón"]],
     "YayoiNanatsuki": ["","Una cubierta de Invocación de los Sabios. La imagen de la carta exhibe un efecto visual único, mientras que su marco brilla con un lustre cristalino, lo que la convierte en una pieza de colección muy valiosa."],
-    "Yearning": ["Comida","La especialidad de Collei. Los ingredientes ricos en nutrientes se meten dentro del pan. Una comida apta para llevar y comer en cualquier sitio. Según Collei, el filete que lleva se llama “filete a la parrilla del guardabosques\". De alguna manera, le recuerda a cierta entusiasmada persona de rojo. El plato debe de ser la encarnación del anhelo más íntimo de Collei.",["Cocinar"]]
+    "Yearning": ["Comida","La especialidad de Collei. Los ingredientes ricos en nutrientes se meten dentro del pan. Una comida apta para llevar y comer en cualquier sitio. Según Collei, el filete que lleva se llama “filete a la parrilla del guardabosques”. De alguna manera, le recuerda a cierta entusiasmada persona de rojo. El plato debe de ser la encarnación del anhelo más íntimo de Collei.",["Cocinar"]]
   }
 }

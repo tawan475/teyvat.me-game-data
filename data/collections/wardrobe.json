@@ -165,7 +165,9 @@
       [213700,10000137,0,0,1,"","",0],
       [214000,10000140,0,0,1,"","",0],
       [214300,10000143,0,0,1,"","",0],
+      [214700,10000147,0,0,1,"","",0],
       [214800,10000148,0,0,1,"","",0],
+      [214900,10000149,0,0,1,"","",0],
       [215000,10000150,0,0,1,"","",0],
       [290100,10000901,0,0,1,"","",0],
       [290200,10000902,0,0,1,"","",0],
@@ -554,7 +556,10 @@
       [210300,"UI_NameCardIcon_Valeriy","UI_NameCardPic_Valeriy_P"],
       [210301,"UI_NameCardIcon_Snezhnaya2","UI_NameCardPic_Snezhnaya2_P"],
       [210302,"UI_NameCardIcon_Tps2","UI_NameCardPic_Tps2_P"],
-      [210303,"UI_NameCardIcon_Bp54","UI_NameCardPic_Bp54_P"]
+      [210303,"UI_NameCardIcon_Bp54","UI_NameCardPic_Bp54_P"],
+      [210304,"UI_NameCardIcon_Anastasya","UI_NameCardPic_Anastasya_P"],
+      [210305,"UI_NameCardIcon_Danica","UI_NameCardPic_Danica_P"],
+      [210306,"UI_NameCardIcon_Bp55","UI_NameCardPic_Bp55_P"]
     ]
   }
 }

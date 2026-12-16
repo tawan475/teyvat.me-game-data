@@ -427,6 +427,7 @@
     "26310501": "Chimeric Winged Lion",
     "26310701": "Chimeric Crocohoof",
     "26310801": "Chimeric Skorp",
+    "26311001": "Chimeric Shellspinner",
     "28010101": "Golden Crab",
     "28010102": "Sun Crab",
     "28010103": "Ocean Crab",
@@ -665,7 +666,8 @@
     "29091101": "Lord of Eroded Primal Fire",
     "29122000": "The Game Before the Gate",
     "29130201": "The Doctor",
-    "29150101": "Il Dottore"
+    "29150101": "Il Dottore",
+    "29170101": "Matrix of Eternally Transcendent Algorithms"
   },
   "special": {
     "123": ["Sisa Cahaya Penciptaan"],
@@ -1094,6 +1096,7 @@
     "26310501": ["Chimeric Winged Lion"],
     "26310701": ["Chimeric Crocohoof"],
     "26310801": ["Chimeric Skorp"],
+    "26311001": ["Bintang Membara dan Dingin"],
     "29010101": ["Stormterror","Stormterror Dvalin"],
     "29020101": ["Boreas","Andrius"],
     "29030101": ["Childe"],
@@ -1106,7 +1109,8 @@
     "29091001": ["Fatui Harbinger ke-4"],
     "29091101": ["Naga Mati yang Dibentuk"],
     "29130201": ["Il Dottore"],
-    "29150101": ["Il Dottore"]
+    "29150101": ["Il Dottore"],
+    "29170101": ["Hakim Prinsip Langit","Yang Diusir Karena Paralogisme"]
   },
   "legends": {
     "81364": ["Ninianne of the Lake","Roh Danau Penakluk Celah",""],

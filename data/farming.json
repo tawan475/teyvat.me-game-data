@@ -64,7 +64,8 @@
     [97,"Immortal Construct",20,["UnscorchedBlossomBranch"],[["AgnidusAgateSliver","AgnidusAgateFragment","AgnidusAgateChunk","AgnidusAgateGemstone"]],["Immortal Construct"]],
     [98,"Chimeric Winged Lion",20,["SeveredTailOfTheSkyRoamer"],[["VajradaAmethystSliver","VajradaAmethystFragment","VajradaAmethystChunk","VajradaAmethystGemstone"],["VayudaTurquoiseSliver","VayudaTurquoiseFragment","VayudaTurquoiseChunk","VayudaTurquoiseGemstone"]],["Chimeric Winged Lion"]],
     [103,"Guardian Blade of Drifting Snow",20,["VagabondsCrackedArmor"],[["ShivadaJadeSliver","ShivadaJadeFragment","ShivadaJadeChunk","ShivadaJadeGemstone"]],["Guardian Blade of Drifting Snow"]],
-    [104,"Wavebinder",20,["ShatteredStabilityAnchor"],[["VarunadaLazuriteSliver","VarunadaLazuriteFragment","VarunadaLazuriteChunk","VarunadaLazuriteGemstone"]],["Wavebinder"]]
+    [104,"Wavebinder",20,["ShatteredStabilityAnchor"],[["VarunadaLazuriteSliver","VarunadaLazuriteFragment","VarunadaLazuriteChunk","VarunadaLazuriteGemstone"]],["Wavebinder"]],
+    [106,"Chimeric Shellspinner",20,["DamagedFlint"],[["AgnidusAgateSliver","AgnidusAgateFragment","AgnidusAgateChunk","AgnidusAgateGemstone"],["ShivadaJadeSliver","ShivadaJadeFragment","ShivadaJadeChunk","ShivadaJadeGemstone"]],["Chimeric Shellspinner"]]
   ],
   "enemies": [
     [1,"Fatui Cicin Mage","elite",[["RecruitsInsignia","SergeantsInsignia","LieutenantsInsignia"]],[["MistGrassPollen","MistGrass","MistGrassWick"]],["Fatui Electro Cicin Mage","Fatui Cryo Cicin Mage"]],
@@ -210,6 +211,7 @@
     [35,"Frostladen Machinery",7,30,20,["NightOfTheSkysUnveiling","SilkenMoonsSerenade","ResolutionOfSojourner","Gambler"],[5,5,4,4]],
     [36,"Moonchild's Treasures",7,30,20,["AubadeOfMorningstarAndMoon","ADayCarvedFromRisingWinds","TinyMiracle","Instructor"],[5,5,4,4]],
     [37,"Thorny Crown of the Mountain Wind",1,30,20,["CelestialGift","DisenchantmentInDeepShadow","Berserker","TheExile"],[5,5,4,4]],
-    [40,"Inverted Glacier",8,30,20,["ScarletProof","HeartOfTheFurnace","BraveHeart","TheExile"],[5,5,4,4]]
+    [40,"Inverted Glacier",8,30,20,["ScarletProof","HeartOfTheFurnace","BraveHeart","TheExile"],[5,5,4,4]],
+    [41,"Shadow-Tarnished Scars",8,30,20,["EpochalAdvent","EmpyreanSojourn","Berserker","MartialArtist"],[5,5,4,4]]
   ]
 }

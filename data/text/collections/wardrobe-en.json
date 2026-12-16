@@ -165,7 +165,9 @@
       "213700": "Steel and Sash",
       "214000": "Surging Resonance",
       "214300": "Spring's Bond, Winter's Oath",
+      "214700": "Anchored in Grace",
       "214800": "Frost-Cloaked Ambusher",
+      "214900": "Winter's Lament",
       "215000": "Snow Swan's Dance",
       "290100": "Default Outfit",
       "290200": "Default Outfit",
@@ -220,8 +222,8 @@
       "380002": "Super Awesome Magic Key",
       "380003": "A Touch of Frost in Scorching Summer!",
       "390001": "Unbreakable: Durandarte",
-      "390002": "Exaiphanes Blade",
-      "390003": "Exaiphanes Blade"
+      "390002": "Exaiphanes Blade: First Light",
+      "390003": "Exaiphanes Blade: Brilliance"
     },
     "weaponSkinGroups": {
       "1001": "Radiant Metamorphosis: Transcendence",
@@ -554,7 +556,10 @@
       "210300": "Valeriy: Rank",
       "210301": "Snezhnaya: Snow Wings",
       "210302": "Achievement: Stillness",
-      "210303": "Travel Notes: Sacred Spirit"
+      "210303": "Travel Notes: Sacred Spirit",
+      "210304": "Anastasya: Miracle",
+      "210305": "Danica: Haven",
+      "210306": "Travel Notes: Bequeathed Bounty"
     }
   }
 }

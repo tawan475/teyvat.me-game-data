@@ -113,7 +113,7 @@
       "126": ["Zibai","Beyaz Atın Gizli Pınarı"],
       "127": ["Illuga","Kabusun Alevli Kalbi"],
       "128": ["Varka","Poyraz Şövalyesi"],
-      "129": ["Lohen",""],
+      "129": ["Lohen","Keskin Ok Ucu"],
       "130": ["Linnea",""],
       "131": ["Nicole","İçeride Kopan Fırtına"],
       "132": ["Prune","Özlenen Çocuksu Hayaller"],
@@ -168,7 +168,11 @@
       "1049": ["Danica",""],
       "1050": ["Vesna",""],
       "1051": ["Rhinedottir",""],
-      "1052": ["Naberius",""]
+      "1052": ["Naberius",""],
+      "1053": ["Asmoday",""],
+      "1054": ["Sebas",""],
+      "1055": ["Edwin Eastinghouse",""],
+      "1056": ["Maillardet",""]
     }
   }
 }

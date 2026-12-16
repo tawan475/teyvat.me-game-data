@@ -427,6 +427,7 @@
     "26310501": "Sư Tử Cánh Lai Ghép",
     "26310701": "Cá Sấu Móng Lai Ghép",
     "26310801": "Quái Đuôi Bọ Cạp Lai Ghép",
+    "26311001": "Thú Hải Bàn Lai Ghép",
     "28010101": "Cua Hoàng Kim",
     "28010102": "Cua Thái Dương",
     "28010103": "Cua Biển Xanh",
@@ -665,7 +666,8 @@
     "29091101": "Chúa Tể Lửa Nguồn Ăn Mòn",
     "29122000": "Ván Cờ Trước Ngưỡng Cửa",
     "29130201": "Dottore",
-    "29150101": "Il Dottore"
+    "29150101": "Il Dottore",
+    "29170101": "Ma Trận Điều Hành Siêu Việt Vĩnh Cửu"
   },
   "special": {
     "123": ["Chiều Tà Của Ánh Sáng Tạo Hóa"],
@@ -1094,6 +1096,7 @@
     "26310501": ["Sư Tử Cánh Lai Ghép"],
     "26310701": ["Cá Sấu Móng Lai Ghép"],
     "26310801": ["Quái Đuôi Bọ Cạp Lai Ghép"],
+    "26311001": ["Ngôi Sao Băng Giá Và Rực Lửa"],
     "29010101": ["Phong Ma Long","Phong Ma Long - Dvalin"],
     "29020101": ["Boreas","Andrius"],
     "29030101": ["Childe"],
@@ -1106,7 +1109,8 @@
     "29091001": ["Đứng thứ 4 trong Quan Chấp Hành Fatui"],
     "29091101": ["Rèn Đúc Từ Con Rồng Đã Chết"],
     "29130201": ["Il Dottore"],
-    "29150101": ["Il Dottore"]
+    "29150101": ["Il Dottore"],
+    "29170101": ["\"Kẻ Phán Quyết Của Thiên Lý\"","\"Kẻ Bị Phế Truất Của Sai Lầm\""]
   },
   "legends": {
     "81364": ["Ninianne Của Hồ Nước","Ảo Linh Trấn Áp Khe Nứt",""],

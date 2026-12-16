@@ -165,7 +165,9 @@
       "213700": "Stahl und Schärpe",
       "214000": "Nachklang der Strömung",
       "214300": "Frühlingsband und Winterpakt",
+      "214700": "Verankert in Anmut",
       "214800": "Jagd im Frost",
+      "214900": "Winters Klagen",
       "215000": "Tanz des Schneeschwans",
       "290100": "Standardkleidung",
       "290200": "Standardkleidung",
@@ -220,8 +222,8 @@
       "380002": "„Superstarker magischer Schlüssel“",
       "380003": "Leichter Frost im glühenden Sommer!",
       "390001": "Unzerstörbar – Durandarte",
-      "390002": "Exaiphanes-Klinge",
-      "390003": "Exaiphanes-Klinge"
+      "390002": "Exaiphanes-Klinge – Urlicht",
+      "390003": "Exaiphanes-Klinge – Fließender Glanz"
     },
     "weaponSkinGroups": {
       "1001": "Strahlendes Trugbild – Transzendenz",
@@ -554,7 +556,10 @@
       "210300": "Valeriy – Dienstgrad",
       "210301": "Snezhnaya – Schneeflügel",
       "210302": "Errungenschaften – Stille",
-      "210303": "Erlebnispass – Heiligkeit"
+      "210303": "Erlebnispass – Heiligkeit",
+      "210304": "Anastasya – Wunder",
+      "210305": "Danica – Ankerplatz",
+      "210306": "Erlebnispass – Vermächtnis"
     }
   }
 }

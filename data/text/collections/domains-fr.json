@@ -43,6 +43,7 @@
       "38": "Relique de la grâce déchue",
       "39": "Cicatrice d'une obsession maudite",
       "40": "Glacier inversé",
+      "41": "Cicatrices d'ombre",
       "1001": "Profondeurs spiralées",
       "1002": "Temple du Loup",
       "1003": "Temple du Faucon",
@@ -88,7 +89,8 @@
       "1107": "Partie d'échecs non terminée",
       "1108": "Carnage chtonien",
       "1111": "Institut de la fausse lune",
-      "1112": "Champ liant du nirvana universel"
+      "1112": "Champ liant du nirvana universel",
+      "1113": "Marée errante des nés-solitaires"
     }
   }
 }

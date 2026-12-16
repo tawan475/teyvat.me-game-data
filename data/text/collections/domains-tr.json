@@ -43,6 +43,7 @@
       "38": "Kaybedilen Lütfun Yadigarları",
       "39": "Lanetli Saplantının Yara İzleri",
       "40": "Ters Buzul",
+      "41": "Gölgelerin Lekelediği Yara İzleri",
       "1001": "Hiçlik Sarmalı",
       "1002": "Kurt Tapınağı",
       "1003": "Şahin Tapınağı",
@@ -88,7 +89,8 @@
       "1107": "Sonuçlanmamış Satranç Oyunu",
       "1108": "Kasvetli Taarruz",
       "1111": "Sahte Ay Enstitüsü",
-      "1112": "Evrensel Zirvenin Bağlanma Alanı"
+      "1112": "Evrensel Zirvenin Bağlanma Alanı",
+      "1113": "Yalnız Doğan Gelgiti"
     }
   }
 }

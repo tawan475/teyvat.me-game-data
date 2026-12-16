@@ -113,7 +113,7 @@
       "126": ["Zibai","Weißes Pferd und die reine Quelle"],
       "127": ["Illuga","Im Albtraum loderndes Herz"],
       "128": ["Varka","Ritter des Nordwinds"],
-      "129": ["Lohen",""],
+      "129": ["Lohen","Angespitzte Pfeilspitze"],
       "130": ["Linnea",""],
       "131": ["Nicole","Aufruhr im Herzen"],
       "132": ["Prune","Geschätzte kindliche Träume"],
@@ -168,7 +168,11 @@
       "1049": ["Danica",""],
       "1050": ["Vesna",""],
       "1051": ["Rheindottir",""],
-      "1052": ["Naberius",""]
+      "1052": ["Naberius",""],
+      "1053": ["Asmodäus",""],
+      "1054": ["Sebas",""],
+      "1055": ["Edwin Eastinghouse",""],
+      "1056": ["Maillardet",""]
     }
   }
 }

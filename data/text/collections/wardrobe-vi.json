@@ -165,7 +165,9 @@
       "213700": "Thép Và Lụa",
       "214000": "Dư Âm Dòng Chảy",
       "214300": "Xuân Ước Đông Hẹn",
+      "214700": "Hầu Gái Tận Tâm",
       "214800": "Chuyến Đi Săn Sương Giá",
+      "214900": "Bi Thương Mùa Đông",
       "215000": "Vũ Điệu Thiên Nga Tuyết",
       "290100": "Thời Trang Mặc Định",
       "290200": "Thời Trang Mặc Định",
@@ -220,8 +222,8 @@
       "380002": "Chìa Khóa Phép Thuật Siêu Đỉnh",
       "380003": "Sương Mát Giữa Hè Nóng!",
       "390001": "Bất Hoại - Durandal",
-      "390002": "Thanh Kiếm Exaiphanes",
-      "390003": "Thanh Kiếm Exaiphanes"
+      "390002": "Thanh Kiếm Exaiphanes - Bừng Sáng",
+      "390003": "Thanh Kiếm Exaiphanes - Rạng Rỡ"
     },
     "weaponSkinGroups": {
       "1001": "Huyễn Hình Rạng Rỡ: Siêu Việt",
@@ -554,7 +556,10 @@
       "210300": "Valeriy - Quân Hàm",
       "210301": "Snezhnaya - Cánh Tuyết",
       "210302": "Thành Tựu - Tĩnh Lặng",
-      "210303": "Nhật Ký Hành Trình - Linh Thánh"
+      "210303": "Nhật Ký Hành Trình - Linh Thánh",
+      "210304": "Anastasya - Kỳ Tích",
+      "210305": "Danica - Neo Đậu",
+      "210306": "Nhật Ký Hành Trình - Để Lại"
     }
   }
 }
