@@ -13,7 +13,7 @@
  * - `craftingSteps`: the checklist of crafts, conversions and forging that
  *   the totals assume, to do in game before levelling.
  */
-import type { PlannerData, PlannerMaterial, WeeklyBoss } from './index.ts';
+import type { PlannerData, PlannerMaterial, WeeklyBoss } from './planner.ts';
 import type { ExpTotal, MaterialLine, PlanTotals } from './planner-math.ts';
 type Inventory = Readonly<Record<string, number>>;
 /** What a tier has left once its own need and the crafting above are paid. */

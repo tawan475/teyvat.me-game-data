@@ -22,7 +22,8 @@
  * it is costed at. EXP is counted in points; the books and ores it takes are
  * a separate step (`expItemMix`).
  */
-import type { AscensionPhase, ExpItem, ItemCost, PlannerData, PlannerMaterial, WeaponType } from './index.ts';
+import type { WeaponType } from './format.ts';
+import type { AscensionPhase, ExpItem, ItemCost, PlannerData, PlannerMaterial } from './planner.ts';
 import { type AzothTotal, type ForgeTotal, type SolventTotal } from './planner-convert.ts';
 export { craftFamily } from './planner-convert.ts';
 export interface Talents {

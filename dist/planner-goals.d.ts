@@ -8,7 +8,7 @@
  * - `nextStep`: the furthest a goal can go right now with the stock (levels
  *   and ascensions first, then talents one level at a time).
  */
-import type { AscensionPhase, PlannerData } from './index.ts';
+import type { AscensionPhase, PlannerData } from './planner.ts';
 import { type CharacterState, type PlanGoal, type PlanOptions, type PlanTotals, type Requirement, type WeaponState } from './planner-math.ts';
 type Inventory = Readonly<Record<string, number>>;
 /**

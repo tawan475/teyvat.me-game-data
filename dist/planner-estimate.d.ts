@@ -25,7 +25,7 @@
  * now from a snapshot.
  */
 import type { DropRates } from './drops.ts';
-import type { DomainEntry, DomainTier, PlannerData, WeeklyBoss } from './index.ts';
+import type { DomainEntry, DomainTier, PlannerData, WeeklyBoss } from './planner.ts';
 import { type WeeklyBossTotal } from './planner-convert.ts';
 import { type MaterialLine, type PlanGoal, type PlanOptions, type PlanTotals, type SourceGroup } from './planner-math.ts';
 export interface EstimateOptions {
