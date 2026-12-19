@@ -263,7 +263,7 @@ export declare const SECTIONS: {
     };
     /** Crafting Bench recipes: the item made; `icon` its icon. */
     readonly crafting: {
-        readonly columns: readonly ["result", "type", "subType", "icon"];
+        readonly columns: readonly ["result", "type", "subType", "icon", "recipe"];
         readonly text: readonly ["name"];
     };
     /** The blacksmith's: ores and weapons; `icon` the item's. */

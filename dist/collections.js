@@ -138,7 +138,8 @@ export const SECTIONS = {
     spincrystals: { columns: ['city', 'number', 'item', 'isDefault', 'order'], text: ['name'] },
     // Crafting (CombineDataNotify, ForgeDataNotify, CompoundDataNotify)
     /** Crafting Bench recipes: the item made; `icon` its icon. */
-    crafting: { columns: ['result', 'type', 'subType', 'icon'], text: ['name'] },
+    // `recipe`: the Crafting Bench tab it is on: '' Crafting, 'convert' Convert (from v7.3.4).
+    crafting: { columns: ['result', 'type', 'subType', 'icon', 'recipe'], text: ['name'] },
     /** The blacksmith's: ores and weapons; `icon` the item's. */
     forging: { columns: ['result', 'icon'], text: ['name'] },
     /** Processing (the cooking pot's ingredients). */
