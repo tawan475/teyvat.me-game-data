@@ -269,10 +269,6 @@
       "15019": "Prithiva-Topas-Bruchstück",
       "15020": "Prithiva-Topas-Brocken",
       "15021": "Prithiva-Topas",
-      "16003": "Öl „Geheime Geliebte“",
-      "16004": "Öl „Bergbrokat“",
-      "16005": "Öl „Schleierhafte Fügung“",
-      "16006": "Minzöl",
       "16007": "Spezial-Geröllöl",
       "16008": "Namenlose, verbotene Medizin des Königshofs",
       "22001": "Anemoculus-Resonanzstein",
@@ -602,11 +598,7 @@
       "71401": "Unbearbeiteter Katalysator des Grenzlands",
       "71402": "Unbearbeiteter Katalysator des Grenzlands",
       "71501": "Unbearbeitete Stangenwaffe des Grenzlands",
-      "71502": "Unbearbeitete Stangenwaffe des Grenzlands",
-      "200004": "Laterne",
-      "220029": "Präzisionsbombe",
-      "220030": "Splitterbombe",
-      "220031": "Brandbombe"
+      "71502": "Unbearbeitete Stangenwaffe des Grenzlands"
     },
     "forging": {
       "11001": "Minderwertiges Verstärkungserz",

@@ -54,9 +54,12 @@ export declare const SECTIONS: {
         readonly columns: readonly [];
         readonly text: readonly ["name"];
     };
-    /** Tutorials. */
+    /**
+     * Tutorials. Entries with the same `group` (0: none) are one in the game's Archive: the World
+     * Level tips, one per level, of which the player has those reached.
+     */
     readonly tutorials: {
-        readonly columns: readonly ["tutorial", "type", "order", "icon"];
+        readonly columns: readonly ["tutorial", "type", "order", "icon", "group"];
         readonly text: readonly ["name"];
     };
     /** Viewpoints: `area` is a WorldArea id. */
@@ -332,9 +335,13 @@ export declare const SECTIONS: {
         readonly columns: readonly ["exp", "reward", "items"];
         readonly text: readonly ["unlock"];
     };
-    /** Profile pictures (gi_player.profilePicture.id): the round icon ("" for none). */
+    /**
+     * Profile pictures (gi_player.profilePicture.id): the round icon ("" for none), and the character
+     * (10000005) or outfit (200501) it comes with, 0 for the rest. Players who picked theirs before
+     * pictures had ids still send only those two (profilePicture.avatarId, costumeId).
+     */
     readonly profilePictures: {
-        readonly columns: readonly ["icon"];
+        readonly columns: readonly ["icon", "look"];
         readonly text: readonly [];
     };
     /** Profile picture frames (gi_player.profilePicture.frameId): the sprite ("" unknown), the frame group. */

@@ -1,6 +1,6 @@
 {
   "name": "@gdt/game-data",
-  "version": "7.3.2+790a526e",
+  "version": "7.3.3+790a526e",
   "description": "Genshin Impact game data (costs, materials, domains, achievements, anecdotes, collections, endgame modes, enemies, image names) with typed loaders and planner math",
   "license": "MIT",
   "type": "module",

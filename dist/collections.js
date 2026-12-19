@@ -34,8 +34,11 @@ export const SECTIONS = {
     /** Books: one entry per volume; `series` is a bookSeries id. */
     books: { columns: ['material', 'series', 'order', 'icon'], text: ['name'] },
     bookSeries: { columns: [], text: ['name'] },
-    /** Tutorials. */
-    tutorials: { columns: ['tutorial', 'type', 'order', 'icon'], text: ['name'] },
+    /**
+     * Tutorials. Entries with the same `group` (0: none) are one in the game's Archive: the World
+     * Level tips, one per level, of which the player has those reached.
+     */
+    tutorials: { columns: ['tutorial', 'type', 'order', 'icon', 'group'], text: ['name'] },
     /** Viewpoints: `area` is a WorldArea id. */
     viewpoints: { columns: ['city', 'scene', 'area', 'order', 'image'], text: ['name'] },
     /** Artifacts: one entry per set and rarity (`level`); `icon` its flower (else the first piece it has). */
@@ -174,8 +177,12 @@ export const SECTIONS = {
      * level, the reward id and its items as [item id, count, item id, count…].
      */
     arLevels: { columns: ['exp', 'reward', 'items'], text: ['unlock'] },
-    /** Profile pictures (gi_player.profilePicture.id): the round icon ("" for none). */
-    profilePictures: { columns: ['icon'], text: [] },
+    /**
+     * Profile pictures (gi_player.profilePicture.id): the round icon ("" for none), and the character
+     * (10000005) or outfit (200501) it comes with, 0 for the rest. Players who picked theirs before
+     * pictures had ids still send only those two (profilePicture.avatarId, costumeId).
+     */
+    profilePictures: { columns: ['icon', 'look'], text: [] },
     /** Profile picture frames (gi_player.profilePicture.frameId): the sprite ("" unknown), the frame group. */
     profileFrames: { columns: ['icon', 'group'], text: [] },
     /** Music game songs (by song id): cover; name and the character it is about. */

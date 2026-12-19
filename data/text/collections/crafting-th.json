@@ -269,10 +269,6 @@
       "15019": "Prithiva Topaz Fragment",
       "15020": "Prithiva Topaz Chunk",
       "15021": "Prithiva Topaz Gemstone",
-      "16003": "น้ำมันหอมระเหย \"Golden House Mistress\"",
-      "16004": "น้ำมันหอมระเหย \"Valley Weaver\"",
-      "16005": "น้ำมันหอมระเหย \"Fate's Yearning\"",
-      "16006": "Mint Essential Oil",
       "16007": "น้ำมันหินสูตรพิเศษ",
       "16008": "ยาต้องห้ามนิรนามแห่งราชสำนัก",
       "22001": "Anemoculus Resonance Stone",
@@ -602,11 +598,7 @@
       "71401": "Borderland Catalyst Billet",
       "71402": "Borderland Catalyst Billet",
       "71501": "Borderland Polearm Billet",
-      "71502": "Borderland Polearm Billet",
-      "200004": "โคม Xiao",
-      "220029": "Straight Shooter",
-      "220030": "Floaty Splody",
-      "220031": "Hot Pod"
+      "71502": "Borderland Polearm Billet"
     },
     "forging": {
       "11001": "Enhancement Ore",
